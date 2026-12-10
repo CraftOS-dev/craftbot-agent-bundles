@@ -13,12 +13,13 @@ Output structure:
     │   └── ROLE.md   (from role.md)
     ├── skills/
     │   ├── enabled.json   ({"enabled_skills": [...]})
-    │   └── <bundled-skill>/SKILL.md  (each bundled skill folder copied verbatim)
+    │   └── <skill>/SKILL.md  (every skill folder, bundled and default, copied verbatim)
     └── mcp/
         └── servers.json   ({"mcp_servers": [...env values stripped...]})
 
-Default skills (already shipped with CraftBot) are listed by name in enabled.json
-but their folders are NOT copied — the recipient already has them.
+Default skills (shipped with CraftBot) are copied from the CraftBot checkout
+this repo sits in, so an install that lacks one still gets it; an install
+that has one keeps its own copy.
 
 Usage:
     python build.py                  # build all agents
@@ -184,7 +185,7 @@ def _build_readme(manifest: Dict[str, Any]) -> str:
         f"Created: `{manifest['created_at']}`\n\n"
         f"## Personality\n- SOUL.md (always-on identity)\n- ROLE.md (role/playbooks/SOTA tool reference)\n\n"
         f"## Bundled skills (ship inside this .craftbot)\n{skills_b}\n\n"
-        f"## CraftBot default skills (already on recipient's install)\n{skills_d}\n\n"
+        f"## CraftBot default skills (copies ship inside this .craftbot; an install that has one keeps its own)\n{skills_d}\n\n"
         f"## MCP servers (recipient enables in MCP settings)\n{mcps}\n\n"
         "API keys, OAuth secrets, personal memory, and conversation history "
         "are **not** included in this bundle.\n"
@@ -280,15 +281,15 @@ def build_agent(slug: str, verbose: bool = True) -> Dict[str, Any]:
         shutil.copy2(soul_src, profile / "SOUL.md")
         shutil.copy2(role_src, profile / "ROLE.md")
 
-        # skills/ — copy bundled folders, write enabled.json
+        # skills/ — copy every skill folder, write enabled.json
         skills_dir = staging / "skills"
         skills_dir.mkdir()
         (skills_dir / "enabled.json").write_text(
             json.dumps({"enabled_skills": list(resolution.keys())}, indent=2),
             encoding="utf-8")
         for name, kind in resolution.items():
-            if kind == "bundled":
-                _copy_dir_filtered(agent_dir / "skills" / name, skills_dir / name)
+            src = agent_dir / "skills" / name if kind == "bundled" else TOP_LEVEL_SKILLS / name
+            _copy_dir_filtered(src, skills_dir / name)
 
         # mcp/ — servers.json
         mcp_dir = staging / "mcp"

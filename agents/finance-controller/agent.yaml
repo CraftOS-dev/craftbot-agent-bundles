@@ -87,7 +87,6 @@ enabled_skills:
   - xero                                    # Xero via Maton-managed OAuth (no per-recipient OAuth setup)
   - stripe-api                              # Stripe via Maton gateway (Stripe MCP also enabled)
   - invoice-organizer                       # Invoice / receipt classification + tracking
-  - stock-forecast                          # Public-comp / peer multiples / market read
   - stock-market-pro                        # Alt market data layer
 
   # Research + planning (controller spends substantial time researching):

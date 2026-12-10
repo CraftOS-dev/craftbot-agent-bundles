@@ -112,7 +112,6 @@ enabled_skills:
   - slack                                   # IR + finance + legal + ceo internal comms
 
   # Existing finance defaults that ship (IR consumes them):
-  - stock-forecast                          # peer / market read for analyst Q&A prep
   - stock-market-pro                        # alt market data layer
   - writing-skills                          # investor-letter craft, CEO-voice writing
   - writing-assistant                       # alt drafting

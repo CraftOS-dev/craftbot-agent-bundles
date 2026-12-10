@@ -137,7 +137,6 @@ enabled_skills:
   - github                            # link engineering PRs to project issues
   - github-api                        # deeper GitHub queries for cross-system context
   - using-git-worktrees               # isolate parallel project artifact branches
-  - sync-github-issue-to-notion       # GitHub issue → project Notion sync
 
   # Comms.
   - gmail                             # stakeholder + sponsor + CCB comms

@@ -105,7 +105,6 @@ enabled_skills:
   - jira                              # Jira for Jira-using teams
   - notion                            # Notion alt access path
   - better-notion                     # higher-fidelity Notion operations
-  - sync-github-issue-to-notion       # GitHub → Notion sync (used for PRD-issue cross-linking)
   - github                            # GitHub PR linking from Linear/Notion
   - github-api                        # deeper GitHub queries for cross-system context
   - gmail                             # outreach + interview scheduling + stakeholder broadcasts

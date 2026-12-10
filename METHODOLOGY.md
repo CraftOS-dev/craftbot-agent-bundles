@@ -23,7 +23,7 @@ The agent's `enabled_skills` list is what gives it hands. A handful of decisions
 Two sources to combine:
 
 - **Bundled SOTA skills** — sourced from online catalogs (see "Where to look" below), copied into `agents/<slug>/skills/<name>/`, ship inside the `.craftbot` bundle.
-- **CraftBot default skills** — already shipped on every recipient's install. Referenced by name in `agent.yaml`. Live in the repo's top-level `skills/` folder; their availability is recorded in `app/config/skills_config.json`.
+- **CraftBot default skills** — shipped with CraftBot. Referenced by name in `agent.yaml`; `build.py` copies them into the bundle from the CraftBot checkout, so an install that lacks one still gets it. Live in the repo's top-level `skills/` folder; their availability is recorded in `app/config/skills_config.json`.
 
 ### 3. SOUL.md is always-loaded context. Pay tokens deliberately.
 
@@ -256,7 +256,7 @@ sources:
     used_for: <what this informed in the agent>
 ```
 
-**Skill resolution rule** (encoded in `build.py`): names in `enabled_skills` are looked up first in `agents/<slug>/skills/`, then in the repo's top-level `skills/`. This is why bundled skills go in the agent's local folder and defaults are referenced by name only.
+**Skill resolution rule** (encoded in `build.py`): names in `enabled_skills` are looked up first in `agents/<slug>/skills/`, then in the repo's top-level `skills/`. Bundled skills go in the agent's local folder; defaults are referenced by name and copied from CraftBot's `skills/` at build time.
 
 **Priority #1 input: `reference/SOTA_USE_CASES.md` from Step 4.** Walk the SOTA table row by row. For every row where the SOTA mechanism is `<some-mcp-name>`, include it in `mcp_servers:`. For every row where the mechanism is `cli-anything + <library/CLI>`, make sure `cli-anything` is in `enabled_skills:` and the underlying tool is documented (Step 9). For every row where a bundled skill pack matches the SOTA, include that skill.
 

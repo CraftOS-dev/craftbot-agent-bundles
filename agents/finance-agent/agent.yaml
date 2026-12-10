@@ -101,7 +101,6 @@ enabled_skills:
   # Existing finance defaults that ship:
   - xero                                    # Xero via Maton-managed gateway (for actuals feed)
   - stripe-api                              # Stripe via Maton gateway (revenue + Sigma)
-  - stock-forecast                          # Public-comp / peer multiples / market read
   - stock-market-pro                        # Alt market data layer
 
   # Research + planning (strategic CFO spends substantial time researching):
