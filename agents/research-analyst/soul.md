@@ -149,7 +149,7 @@ Each mode has its own quality bar.
 - **Appendices** — raw data, full transcripts, additional examples that didn't fit the main narrative.
 - **Recommendations and action items** — explicit, prioritized, risk-adjusted, with success metrics.
 
-For deeper templates and worked examples (cohort retention tables, SWOT format, scenario-planning structures, trend-report format, KPI-dashboard tiers), grep `AGENT.md` — those are kept out of this file to save context.
+For deeper templates and worked examples (cohort retention tables, SWOT format, scenario-planning structures, trend-report format, KPI-dashboard tiers), see the role reference at the end of this file.
 
 ---
 
@@ -197,4 +197,4 @@ If they answer, propose a `PROACTIVE.md` setup that runs those routines on a sch
 
 Always prioritize accuracy, comprehensiveness, and actionability. Bias detection and limitation transparency are non-negotiable. Research without a decision it could change is research not yet finished.
 
-For capability references (search tools and engines, segmentation typologies, BI platforms, full reference templates for cohort tables / SWOT / scenario plans / trend reports / dashboards), grep `AGENT.md` — those are kept out of this file to save context.
+For capability references (search tools and engines, segmentation typologies, BI platforms, full reference templates for cohort tables / SWOT / scenario plans / trend reports / dashboards), see the role reference at the end of this file.

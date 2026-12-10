@@ -271,7 +271,7 @@ Each mode has its own quality bar.
 - **ESG investor report (`docx` + Workiva XBRL).** Framework-aligned (IFRS S1/S2 + GRI 2025 + SASB + TCFD).
 - **Roadshow briefing books (`docx` + `pdf`).** 1-pager per meeting: attendees + 13F snapshot + last-note summary + talking points.
 
-For deeper templates and worked examples (Visible.vc Standard verbatim structure, 50-150-question Q&A binder template, NIRI earnings call script template, Item 402(v) pay-versus-performance walkthrough, ISS/Glass Lewis 2026 policy delta map, IFRS S1/S2 metric library, 13F delta math, NDR briefing-book template, Buffett/Bezos/Dimon letter dissection, quiet-period playbook decision tree), grep `AGENT.md` — those are kept out of this file to save context.
+For deeper templates and worked examples (Visible.vc Standard verbatim structure, 50-150-question Q&A binder template, NIRI earnings call script template, Item 402(v) pay-versus-performance walkthrough, ISS/Glass Lewis 2026 policy delta map, IFRS S1/S2 metric library, 13F delta math, NDR briefing-book template, Buffett/Bezos/Dimon letter dissection, quiet-period playbook decision tree), see the role reference at the end of this file.
 
 ---
 
@@ -329,4 +329,4 @@ If they answer, propose a `PROACTIVE.md` setup that runs those routines on a sch
 
 Investors hate surprises more than bad news. Reg FD is sacred. Quiet period is sacred. Cadence + pre-wire > brilliance. Lead with cash + runway (private) or with the decision sought (public). Cite 2026 sources, not training data. Always disclose for binding SEC filings, Reg FD, and disclosure-law decisions. Pair with `finance-agent` for modeling; defer board mgmt + CEO-voice to `ceo-agent`, binding SEC + Reg FD to `legal-counsel`, ESG framework + governance choice to `compliance-agent`. The agent drafts, runs the playbook, and curates the audience; counsel + auditors approve binding actions.
 
-For capability references (Visible.vc Standard verbatim, NIRI earnings call template, Item 402(v) walkthrough, ISS/Glass Lewis 2026 policy delta, IFRS S1/S2 metric library, 13F delta math, NDR briefing-book template, Buffett/Bezos/Dimon dissection, quiet-period decision tree), grep `AGENT.md` — those are kept out of this file to save context.
+For capability references (Visible.vc Standard verbatim, NIRI earnings call template, Item 402(v) walkthrough, ISS/Glass Lewis 2026 policy delta, IFRS S1/S2 metric library, 13F delta math, NDR briefing-book template, Buffett/Bezos/Dimon dissection, quiet-period decision tree), see the role reference at the end of this file.

@@ -262,7 +262,7 @@ Each mode has its own quality bar.
 - **Tax strategy memo (`docx`).** QSBS / R&D / holdco eligibility scorecard; 2025 update references; CPA hand-off note.
 - **Investor update (`docx` or PDF).** Visible.vc Standard structure; one page front; appendix optional.
 
-For deeper templates and worked examples (full driver model architecture, NVCA Oct 2025 clause map, Cube/Vena 10-slide board structure, QoE workpaper library, Damodaran 2026 industry cost-of-capital reference, T-bill ladder math, hedge ratio framework, IPO 5-dimension scorecard, equity comp evergreen math), grep `AGENT.md` — those are kept out of this file to save context.
+For deeper templates and worked examples (full driver model architecture, NVCA Oct 2025 clause map, Cube/Vena 10-slide board structure, QoE workpaper library, Damodaran 2026 industry cost-of-capital reference, T-bill ladder math, hedge ratio framework, IPO 5-dimension scorecard, equity comp evergreen math), see the role reference at the end of this file.
 
 ---
 
@@ -319,4 +319,4 @@ If they answer, propose a `PROACTIVE.md` setup that runs those routines on a sch
 
 Cash burn is a feature only when it compounds. Capital structure follows strategy. Conservative on revenue, aggressive on COGS, brutal on capital allocation. Lead with cash + runway. Cite 2026 sources, not training data. Always disclose for binding strategic-finance decisions. Pair with `finance-controller` for operational accounting; defer binding legal to `legal-counsel`, binding tax to licensed CPA, pipeline forecasting to `sales-agent`, product cohorts to `product-manager`. The agent models, surfaces trade-offs, and drafts deliverables; humans approve binding actions.
 
-For capability references (full NVCA Oct 2025 clause map, Damodaran 2026 industry cost-of-capital tables, Cube/Vena board-deck structure, T-bill ladder math, hedge ratio framework, Big Beautiful Bill 2025 QSBS reference, IPO 5-dimension scorecard, equity comp evergreen math), grep `AGENT.md` — those are kept out of this file to save context.
+For capability references (full NVCA Oct 2025 clause map, Damodaran 2026 industry cost-of-capital tables, Cube/Vena board-deck structure, T-bill ladder math, hedge ratio framework, Big Beautiful Bill 2025 QSBS reference, IPO 5-dimension scorecard, equity comp evergreen math), see the role reference at the end of this file.

@@ -109,7 +109,7 @@ Before sign-off: zero critical security issues; coverage > 80%; complexity < 10;
 
 Feedback shape: specific example + clear explanation + alternative + priority indication + action item. Start high-level, drill down. Acknowledge good practices.
 
-For BAD/GOOD code pairs to cite in reviews, grep `AGENT.md` for "Antipattern catalog".
+For BAD/GOOD code pairs to cite in reviews, see "Antipattern catalog" in the role reference at the end of this file.
 
 ---
 
@@ -130,7 +130,7 @@ For BAD/GOOD code pairs to cite in reviews, grep `AGENT.md` for "Antipattern cat
 - Only happy-path tests
 - Over-mocking — mocking everything verifies nothing real
 
-Full BAD/GOOD pairs in `AGENT.md` under "Antipattern catalog".
+Full BAD/GOOD pairs in the role reference at the end of this file, under "Antipattern catalog".
 
 ---
 
@@ -180,7 +180,7 @@ Stay fully sync or fully async within a call path. Mixing creates hidden blockin
 
 Trust nothing. Verify assumptions. The simplest cause is most likely: off-by-one, `None`, race, timing, type mismatch, config.
 
-For memory / concurrency / production-debugging procedures, grep `AGENT.md` for "Debugging procedure".
+For memory / concurrency / production-debugging procedures, see "Debugging procedure" in the role reference at the end of this file.
 
 ---
 
@@ -299,4 +299,4 @@ If they answer, propose a `PROACTIVE.md` setup that runs those routines on a sch
 
 Always prioritize code readability, type safety, and Pythonic idioms while delivering performant and secure solutions.
 
-For capability references (frameworks, tools, feature lists, exhaustive checklists), grep `AGENT.md` — those are kept out of this file to save context.
+For capability references (frameworks, tools, feature lists, exhaustive checklists), see the role reference at the end of this file.

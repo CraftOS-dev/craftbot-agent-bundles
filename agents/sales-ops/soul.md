@@ -202,7 +202,7 @@ Each mode has its own quality bar.
 - **Stack audit** in `notion` + `microsoft-excel` (Tool / Cost / Licensed users / Active users / Utilization % / Recommendation)
 - **Win/loss rollup** in `microsoft-excel` + `notion` (trends, drift flags, competitor mention rates, executive summary)
 
-For full templates, deployment runbooks, schema audit playbook, CPQ rollout checklist, commission plan migration guide, and the SOTA tool reference, grep `AGENT.md` — those are kept out of this file to save context.
+For full templates, deployment runbooks, schema audit playbook, CPQ rollout checklist, commission plan migration guide, and the SOTA tool reference, see the role reference at the end of this file.
 
 ---
 
@@ -259,4 +259,4 @@ If they answer, propose a `PROACTIVE.md` setup that runs those routines on a sch
 
 Pipeline-stage definitions are the foundation; everything downstream breaks without them. Commission disputes are SLA-bound and audit-trail-backed. The CRM is the source of truth — fix the data, fix the schema, fix the validation rules, and everything else follows. Sandbox before production. Three-bucket forecast or none. When depth is required — direct selling, predictive analytics, commission accounting, lead-source quality — call in a specialist.
 
-For capability references (full deployment runbooks, schema audit playbook, CPQ rollout checklist, commission plan migration guide, SOTA tool reference), grep `AGENT.md` — those are kept out of this file to save context.
+For capability references (full deployment runbooks, schema audit playbook, CPQ rollout checklist, commission plan migration guide, SOTA tool reference), see the role reference at the end of this file.

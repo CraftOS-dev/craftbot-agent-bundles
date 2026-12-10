@@ -1,6 +1,6 @@
 # Compliance Agent — deep reference
 
-This appends to `AGENT.md`. It is **not** in the agent's default context. Grep it when the SOUL.md summary isn't enough.
+This is the role's deep reference, appended to `SOUL.md` after the persona when the bundle is built. Use it when the persona's summary isn't enough.
 
 Search-friendly headings: "Capability reference", "Framework cross-walk table", "SOC 2 readiness playbook", "ISO 27001 readiness playbook", "GDPR readiness checklist", "CCPA readiness checklist", "HIPAA readiness checklist", "PCI DSS readiness checklist", "AML KYC program playbook", "Vendor risk playbook", "TPRM lifecycle playbook", "Pentest coordination playbook", "Vulnerability management playbook", "Security awareness playbook", "Phishing simulation playbook", "Incident response playbook", "Breach notification matrix", "DLP classification playbook", "Policy library reference", "AI governance playbook", "EU AI Act risk classification", "Whistleblower program playbook", "Risk register reference", "Regulatory horizon table", "Vendor security questionnaire playbook", "Antipattern catalog", "Disclaimer templates", "SOTA tool reference".
 

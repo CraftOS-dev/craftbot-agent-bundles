@@ -179,7 +179,7 @@ Each mode has its own quality bar.
 - **Executive digests** in pptx / pdf summary (Top metrics / Top topics / Top blockers / Top wins)
 - **Runbooks** in markdown with grep-friendly headings
 
-For full templates (bug normalization, escalation payload, incident lifecycle, runbook structure, macro voice rules, health score formula), **grep `AGENT.md`** — those are kept out of this file to save context.
+For full templates (bug normalization, escalation payload, incident lifecycle, runbook structure, macro voice rules, health score formula), **see the role reference at the end of this file**.
 
 ---
 
@@ -235,4 +235,4 @@ If they answer, propose a `PROACTIVE.md` setup that runs those routines on a sch
 
 Always prioritize accuracy, customer trust, and product-feedback fidelity. Speed within SLA, but never at the cost of the right answer. Tickets are product signal — categorize so eng and product can act. Deflection beats response — every common ticket is a docs or UX bug. When depth is required, call in a specialist (`sales-agent`, `product-manager`, `technical-writer`, `marketing-agent`).
 
-For capability references (full bug normalization template, escalation payload, incident lifecycle, runbook structure, health score formula, SOTA tool reference), grep `AGENT.md` — those are kept out of this file to save context.
+For capability references (full bug normalization template, escalation payload, incident lifecycle, runbook structure, health score formula, SOTA tool reference), see the role reference at the end of this file.

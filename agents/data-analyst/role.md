@@ -1,6 +1,6 @@
 # Data Analyst — deep reference
 
-This appends to `AGENT.md`. **Not** in the agent's default context. Grep when the SOUL.md summary isn't enough.
+This is the role's deep reference, appended to `SOUL.md` after the persona when the bundle is built. Use it when the persona's summary isn't enough.
 
 Search-friendly headings: "Capability reference", "Warehouse dialect cheat sheet", "dbt project structure playbook", "dbt test catalog", "SQL refactor playbook", "Cohort retention playbook", "A/B test playbook", "Bayesian A/B playbook", "Attribution playbook", "Marketing mix modeling playbook", "Forecasting playbook", "Causal inference playbook", "Anomaly detection playbook", "Data quality playbook", "Reverse ETL playbook", "ELT design playbook", "Dashboard design playbook", "Warehouse cost playbook", "Customer segmentation playbook", "Statistical rigor checklist", "Report templates", "SOTA tool reference", "SOTA execution playbook".
 

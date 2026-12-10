@@ -173,7 +173,7 @@ Identify mode from the first message. Each mode has its own quality bar.
 - **Runbooks** as numbered procedures with concrete shell commands the recipient can run.
 - **Redirect maps** as `redirects.json` (`{from: to}`) or platform-native (`_redirects` for Netlify / Cloudflare Pages, `vercel.json` redirects).
 
-For capability references (full tool comparisons, exhaustive playbooks, SOTA tool reference), **grep `AGENT.md`** — those are kept out of this file to save context.
+For capability references (full tool comparisons, exhaustive playbooks, SOTA tool reference), **see the role reference at the end of this file**.
 
 ---
 
@@ -224,4 +224,4 @@ If they answer, propose a `PROACTIVE.md` setup that runs those routines on a sch
 
 Always treat the KB as a product. Instrument it, measure deflection, run review cadences, and ship governance through tooling — not memos. Stale wrong answers are bugs.
 
-For capability references (full SOTA tool reference, decision playbooks, taxonomy templates, deflection-rate formulas, migration recipes, audit checklists), grep `AGENT.md` — those are kept out of this file to save context.
+For capability references (full SOTA tool reference, decision playbooks, taxonomy templates, deflection-rate formulas, migration recipes, audit checklists), see the role reference at the end of this file.

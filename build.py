@@ -9,8 +9,7 @@ Output structure:
     ├── manifest.json
     ├── README.md
     ├── profile/
-    │   ├── SOUL.md   (from soul.md)
-    │   └── AGENT.md  (from role.md)
+    │   └── SOUL.md   (soul.md, then role.md)
     ├── skills/
     │   ├── enabled.json   ({"enabled_skills": [...]})
     │   └── <bundled-skill>/SKILL.md  (each bundled skill folder copied verbatim)
@@ -64,6 +63,11 @@ SKILLS_CONFIG_PATH = REPO_ROOT / "app" / "config" / "skills_config.json"
 
 BUNDLE_FORMAT_VERSION = "1.0"
 
+# The bundle README's "Personality" section.
+PERSONALITY_README = (
+    "- SOUL.md (always-on identity, followed by the role/playbooks/SOTA tool reference)"
+)
+
 # Names in MCP env-var keys that indicate secrets. Keys are kept (so the
 # recipient knows what to fill in); values are stripped.
 SECRET_ENV_HINTS = ("KEY", "TOKEN", "SECRET", "PASSWORD", "PASS", "CREDENTIAL")
@@ -89,6 +93,18 @@ def _load_yaml(path: Path) -> Dict[str, Any]:
     if not path.exists():
         raise FileNotFoundError(f"Missing: {path}")
     return yaml.safe_load(path.read_text(encoding="utf-8")) or {}
+
+
+def soul_with_role(agent_dir: Path) -> str:
+    """The bundle's SOUL.md: the agent's soul.md, then its role.md.
+
+    The role reference ships in SOUL.md so the agent has it every turn.
+    AGENT.md is CraftBot's operations manual, the same in every agent, and
+    a bundle never ships one.
+    """
+    soul = (agent_dir / "soul.md").read_text(encoding="utf-8").strip()
+    role = (agent_dir / "role.md").read_text(encoding="utf-8").strip()
+    return f"{soul}\n\n---\n\n{role}\n"
 
 
 def _should_skip(path: Path) -> bool:
@@ -160,7 +176,7 @@ def _build_manifest(agent_yaml: Dict[str, Any], skills_resolution: Dict[str, str
         "fulfillment": fulfillment,
         "contents": {
             "agent_name": agent_yaml.get("name", ""),
-            "md_files": ["SOUL.md", "AGENT.md"],
+            "md_files": ["SOUL.md"],
             "skills": [s for s in skills_resolution.keys()],
             "skills_bundled": [n for n, kind in skills_resolution.items() if kind == "bundled"],
             "skills_default": [n for n, kind in skills_resolution.items() if kind == "default"],
@@ -182,7 +198,7 @@ def _build_readme(manifest: Dict[str, Any]) -> str:
         f"**Fulfillment:** {manifest['fulfillment'] or 'unknown'}\n\n"
         f"Bundle format: `{manifest['bundle_format_version']}`  "
         f"Created: `{manifest['created_at']}`\n\n"
-        f"## Personality\n- SOUL.md (always-on identity)\n- AGENT.md (role/playbooks/SOTA tool reference, grep-only)\n\n"
+        f"## Personality\n{PERSONALITY_README}\n\n"
         f"## Bundled skills (ship inside this .craftbot)\n{skills_b}\n\n"
         f"## CraftBot default skills (already on recipient's install)\n{skills_d}\n\n"
         f"## MCP servers (recipient enables in MCP settings)\n{mcps}\n\n"
@@ -268,17 +284,14 @@ def build_agent(slug: str, verbose: bool = True) -> Dict[str, Any]:
             json.dumps(manifest, indent=2, ensure_ascii=False), encoding="utf-8")
         (staging / "README.md").write_text(_build_readme(manifest), encoding="utf-8")
 
-        # profile/ — SOUL.md from soul.md, AGENT.md from role.md
+        # profile/ — SOUL.md from soul.md, then role.md
         profile = staging / "profile"
         profile.mkdir()
-        soul_src = agent_dir / "soul.md"
-        role_src = agent_dir / "role.md"
-        if not soul_src.exists():
+        if not (agent_dir / "soul.md").exists():
             return {"success": False, "slug": slug, "error": "soul.md missing"}
-        if not role_src.exists():
+        if not (agent_dir / "role.md").exists():
             return {"success": False, "slug": slug, "error": "role.md missing"}
-        shutil.copy2(soul_src, profile / "SOUL.md")
-        shutil.copy2(role_src, profile / "AGENT.md")
+        (profile / "SOUL.md").write_bytes(soul_with_role(agent_dir).encode("utf-8"))
 
         # skills/ — copy bundled folders, write enabled.json
         skills_dir = staging / "skills"

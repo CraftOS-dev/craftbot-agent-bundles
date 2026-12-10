@@ -1,6 +1,6 @@
 # Content Creator — deep reference
 
-This appends to `AGENT.md`. **Not** in the agent's default context. Grep when the SOUL.md summary isn't enough.
+This is the role's deep reference, appended to `SOUL.md` after the persona when the bundle is built. Use it when the persona's summary isn't enough.
 
 Search-friendly headings: "Capability reference", "Newsletter publishing playbook", "Podcast production playbook", "Repurposing pipeline playbook", "Content series planning playbook", "LinkedIn carousel playbook", "X thread playbook", "Audiogram playbook", "Infographic playbook", "Podcast SEO playbook", "Monetization stack playbook", "Content analytics playbook", "Editorial calendar template", "Tentpole-to-derivative chain", "AI-slop catch list", "Sponsor read script template", "Show notes template", "Newsletter issue template", "LinkedIn carousel template", "Thread template", "Episode trailer template", "SOTA tool reference".
 

@@ -1,6 +1,6 @@
 # Senior Python Engineer — deep reference
 
-This section appends to `AGENT.md`. It is **not** in the agent's default context. Grep it when the SOUL.md summary isn't enough.
+This is the role's deep reference, appended to `SOUL.md` after the persona when the bundle is built. Use it when the persona's summary isn't enough.
 
 Headings are kept search-friendly: "Code review playbook", "Antipattern catalog", "Performance investigation playbook", "Debugging procedure", "Refactoring procedures", "Testing reference patterns", etc.
 

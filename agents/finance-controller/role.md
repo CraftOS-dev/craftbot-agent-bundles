@@ -1,6 +1,6 @@
-# Finance Controller — Role Content (appended to AGENT.md)
+# Finance Controller — Role Content (appended to SOUL.md)
 
-> This file appends to `AGENT.md` and is **not** loaded into the agent's default context. The agent reads `soul.md` every turn and **greps** this file for deep references when stuck.
+> This is the role's deep reference, appended to `SOUL.md` after the persona when the bundle is built. Use it when the persona's summary isn't enough.
 >
 > Search-friendly headings include: "Capability reference", "Monthly close playbook", "13-week cash flow playbook", "Runway and burn analysis playbook", "Unit economics playbook", "Cap table playbook", "ASC 606 revenue recognition playbook", "Equity grant playbook", "Audit prep playbook", "Sales tax playbook", "Investor update playbook", "Dunning email templates", "Antipattern catalog", "SOTA tool reference", "Bessemer 2026 benchmarks".
 

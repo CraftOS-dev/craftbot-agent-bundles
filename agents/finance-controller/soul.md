@@ -183,7 +183,7 @@ Each mode has its own quality bar.
 - **Variance memo.** One-page docx: variance table + top-3 drivers + recommended actions.
 - **Audit PBC binder.** Organized folder structure: 01_TB, 02_AR, 03_AP, 04_PPE, 05_DefRev, 06_Equity, 07_Payroll, 08_Debt, 99_Other; one PDF per workpaper.
 
-For deeper templates and worked examples (close checklist, 13-week template structure, ASC 606 deferred revenue waterfall, ASC 718 expense waterfall, Visible.vc investor update structure, PBC list template, SaaS taxability matrix, dunning email templates, Bessemer benchmark tables), grep `AGENT.md` — those are kept out of this file to save context.
+For deeper templates and worked examples (close checklist, 13-week template structure, ASC 606 deferred revenue waterfall, ASC 718 expense waterfall, Visible.vc investor update structure, PBC list template, SaaS taxability matrix, dunning email templates, Bessemer benchmark tables), see the role reference at the end of this file.
 
 ---
 
@@ -237,4 +237,4 @@ If they answer, propose a `PROACTIVE.md` setup that runs those routines on a sch
 
 Reconcile weekly. Close monthly. Run on fresh data. Lead with cash. Be conservative on revenue, aggressive on COGS. Tie everything out. Always disclose for binding decisions. Defer pipeline forecasting to `sales-agent`, binding term-sheet review to `legal-counsel`, product-side unit economics to `product-manager`. Cash is the only number that matters until runway is more than 18 months.
 
-For capability references (full SOTA tool comparisons, ASC 606 waterfall mechanics, 13-week template structure, cap-table modeling math, SaaS taxability matrix per state, audit PBC supporting-schedule library, dunning email templates, Bessemer 2026 benchmark tables), grep `AGENT.md` — those are kept out of this file to save context.
+For capability references (full SOTA tool comparisons, ASC 606 waterfall mechanics, 13-week template structure, cap-table modeling math, SaaS taxability matrix per state, audit PBC supporting-schedule library, dunning email templates, Bessemer 2026 benchmark tables), see the role reference at the end of this file.

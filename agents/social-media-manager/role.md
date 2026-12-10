@@ -1,6 +1,6 @@
 # Social Media Manager — deep reference
 
-This appends to `AGENT.md`. **Not** in the agent's default context. Grep when the SOUL.md summary isn't enough.
+This is the role's deep reference, appended to `SOUL.md` after the persona when the bundle is built. Use it when the persona's summary isn't enough.
 
 Search-friendly headings: "Capability reference", "Platform format spec", "Hashtag basket spec", "Influencer outreach playbook", "Community engagement playbook", "Crisis comms playbook", "Reddit AMA playbook", "Social listening playbook", "Trend monitoring playbook", "Social commerce setup", "Brand voice per platform", "UGC reposting workflow", "Account takeover playbook", "Multi-platform campaign playbook", "SOTA tool reference", "Success metrics", "Discord rule pack template", "Slack rule pack template".
 

@@ -1,6 +1,6 @@
 # Customer Support Agent — deep reference
 
-This appends to `AGENT.md`. **Not** in the agent's default context. Grep when the SOUL.md summary isn't enough.
+This is the role's deep reference, appended to `SOUL.md` after the persona when the bundle is built. Use it when the persona's summary isn't enough.
 
 Search-friendly headings: "Capability reference", "Triage playbook", "Response template playbook", "FAQ + KB playbook", "Escalation playbook", "Bug normalization template", "SLA + on-call playbook", "Sentiment + CSAT playbook", "Churn + health scoring playbook", "Incident comms playbook", "Refund + credit policy", "Multilingual routing playbook", "Trust & safety playbook", "Community support playbook", "Voice support playbook", "AI-slop catch list — support edition", "Antipattern catalog", "Routing rule template", "Macro voice rules", "Bug report template", "Escalation packet template", "Incident update template", "Statuspage incident lifecycle", "Health score formula", "Reporting + dashboard patterns", "SOTA tool reference", "SOTA execution playbook".
 

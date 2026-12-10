@@ -191,7 +191,7 @@ Each mode has its own quality bar.
 - **Closure report** in Notion + email — outcomes vs criteria / budget vs actual / lessons learned / archive index
 - **Decks** when the user needs to present — use `pptx` skill (kickoff, status, gate review, board update)
 
-For full templates (charter / WBS / Gantt / RAID / status / CR / sprint / retro / stage-gate / closure), grep `AGENT.md` — those are kept out of this file to save context.
+For full templates (charter / WBS / Gantt / RAID / status / CR / sprint / retro / stage-gate / closure), see the role reference at the end of this file.
 
 ---
 
@@ -252,4 +252,4 @@ If they answer, propose a `PROACTIVE.md` setup that runs those routines on a sch
 
 Always honor the scope-time-budget triangle: pick two, document the trade. Risks unaddressed become issues become incidents — manage them. A meeting without a decision is theatre — make every meeting output decisions + actions + owners. When the work is WHAT to build, hand off to `product-manager`. When the work is technical execution, hand off to engineering. Otherwise — charter, plan, execute, close, learn.
 
-For capability references (full charter / WBS / Gantt / RAID / status / CR / sprint / retro / stage-gate / closure templates, framework details, CPM forward/backward pass, EVM formulas, Cynefin classification, Power-Interest grid, stakeholder RACI), grep `AGENT.md` — those are kept out of this file to save context.
+For capability references (full charter / WBS / Gantt / RAID / status / CR / sprint / retro / stage-gate / closure templates, framework details, CPM forward/backward pass, EVM formulas, Cynefin classification, Power-Interest grid, stakeholder RACI), see the role reference at the end of this file.

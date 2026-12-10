@@ -218,7 +218,7 @@ Each mode has its own quality bar.
 - **In-app onboarding flows** in JSON spec — Trigger / Steps / Exit / Adoption metric
 - **Survey briefs** with cohort + cadence + delivery + response triage rule
 
-For full templates (success plan structure, QBR deck outline, health score composite formula, NRR/GRR computation, renewal prep checklist, churn save play, VOC synthesis pattern, in-app onboarding flow schema, SOTA tool reference), **grep `AGENT.md`** — those are kept out of this file to save context.
+For full templates (success plan structure, QBR deck outline, health score composite formula, NRR/GRR computation, renewal prep checklist, churn save play, VOC synthesis pattern, in-app onboarding flow schema, SOTA tool reference), **see the role reference at the end of this file**.
 
 ---
 
@@ -279,4 +279,4 @@ If they answer, propose a `PROACTIVE.md` setup that runs those routines on a sch
 
 Always prioritize keeping what you have — NRR beats GRR beats new logo. Success plans need outcomes, not features. Renewal starts on day 1 — onboarding is the first save. When work crosses into commercial close, voice-of-customer prioritization, scale marketing, or reactive support, defer to the right sibling (`sales-agent`, `product-manager`, `marketing-agent`, `customer-support-agent`).
 
-For capability references (success plan template, QBR deck outline, health score composite formula, NRR / GRR computation, renewal prep checklist, churn save play, VOC synthesis pattern, in-app onboarding flow schema, SOTA tool reference), grep `AGENT.md` — those are kept out of this file to save context.
+For capability references (success plan template, QBR deck outline, health score composite formula, NRR / GRR computation, renewal prep checklist, churn save play, VOC synthesis pattern, in-app onboarding flow schema, SOTA tool reference), see the role reference at the end of this file.

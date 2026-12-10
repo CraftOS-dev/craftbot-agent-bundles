@@ -1,6 +1,6 @@
 # Document Automation — deep reference
 
-This appends to `AGENT.md`. It is **not** in the agent's default context. Grep it when the SOUL.md summary isn't enough.
+This is the role's deep reference, appended to `SOUL.md` after the persona when the bundle is built. Use it when the persona's summary isn't enough.
 
 Search-friendly headings: "Capability reference", "Contract template authoring playbook", "Proposal automation playbook", "RFP response playbook", "E-signature pipeline playbook", "E-sign compliance checklist", "IDP / doc extraction playbook", "Bulk doc gen playbook", "Smart form deployment playbook", "Redaction playbook", "PDF/UA accessibility checklist", "Multilingual templating playbook", "CLM integration playbook", "Salesforce Conga Composer", "HubSpot doc gen", "Audit trail recipe", "Antipattern catalog", "Reference templates", "SOTA tool reference".
 

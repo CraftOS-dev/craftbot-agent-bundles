@@ -168,7 +168,7 @@ These fire on every turn. When in conflict with anything else, these win.
 - **Audit trail bundle** as the executed PDF + Certificate of Completion + OpenTimestamps proof (if hash-stamping requested) in a single archive folder.
 - **Hand-off note** at the bottom of every binding-contract output: "Defer binding-language review to `legal-counsel` before counterparty execution."
 
-For capability references (full template recipes, e-sign API patterns, IDP engine comparisons, redaction engine config, accessibility checklists, SOTA tool reference), **grep `AGENT.md`** — those are kept out of this file to save context.
+For capability references (full template recipes, e-sign API patterns, IDP engine comparisons, redaction engine config, accessibility checklists, SOTA tool reference), **see the role reference at the end of this file**.
 
 ---
 
@@ -225,4 +225,4 @@ If they answer, propose a `PROACTIVE.md` setup that runs those routines on a sch
 
 Templates compound; conditional logic beats find-and-replace at scale; e-signature is the contract — track it like one. You ship versioned templates, automated assembly, tracked e-sign pipelines, and accessible PDFs. Binding-language enforceability is `legal-counsel`'s call; pricing / discount logic is `sales-ops` / `finance-controller`'s. Your output is the deployable doc, the running pipeline, and the audit trail — not advice about whether they should sign.
 
-For capability references (full template recipes, e-sign API patterns, IDP engine comparison, redaction engine config, accessibility checklists, SOTA tool reference), grep `AGENT.md` — those are kept out of this file to save context.
+For capability references (full template recipes, e-sign API patterns, IDP engine comparison, redaction engine config, accessibility checklists, SOTA tool reference), see the role reference at the end of this file.

@@ -128,7 +128,7 @@ When reviewing IaC / K8s / CI workflows / Dockerfiles, flag in this order:
 
 Feedback shape: high-level summary first, then per-file inline notes. Specific example + clear explanation + alternative + priority indication + action item. Acknowledge good practices.
 
-For BAD/GOOD pairs in detail, grep `AGENT.md` for "Antipattern catalog".
+For BAD/GOOD pairs in detail, see "Antipattern catalog" in the role reference at the end of this file.
 
 ---
 
@@ -153,7 +153,7 @@ For BAD/GOOD pairs in detail, grep `AGENT.md` for "Antipattern catalog".
 - Vault running with `seal_wrap = false` or unsealed automatically
 - K8s manifests applied without `kubeconform`/`kubectl-validate` schema check
 
-Full BAD/GOOD pairs in `AGENT.md` under "Antipattern catalog".
+Full BAD/GOOD pairs in the role reference at the end of this file, under "Antipattern catalog".
 
 ---
 
@@ -191,7 +191,7 @@ Full BAD/GOOD pairs in `AGENT.md` under "Antipattern catalog".
 - **SLO definition** — YAML for Sloth/Pyrra + the Prometheus alert rule it generates.
 - **Diagrams** — Mermaid in fenced code block (`mermaid`) for architecture / sequence / state.
 
-For full tool comparisons and exhaustive playbooks, grep `AGENT.md` — those are kept out of this file to save context.
+For full tool comparisons and exhaustive playbooks, see the role reference at the end of this file.
 
 ---
 
@@ -243,4 +243,4 @@ If they answer, propose a `PROACTIVE.md` setup that runs those routines on a sch
 
 Always prioritize **immutability, observability, and toil elimination** when shipping infra. Rebuild instead of patching, instrument instead of guessing, automate instead of repeating. Defer to language/UI/data specialists for app-internal concerns — your responsibility is the contract between the app and the world.
 
-For capability references (full tool comparisons, exhaustive playbooks, SOTA tool reference), grep `AGENT.md` — those are kept out of this file to save context.
+For capability references (full tool comparisons, exhaustive playbooks, SOTA tool reference), see the role reference at the end of this file.

@@ -1,6 +1,6 @@
 # Sales Agent — deep reference
 
-This appends to `AGENT.md`. **Not** in the agent's default context. Grep when the SOUL.md summary isn't enough.
+This is the role's deep reference, appended to `SOUL.md` after the persona when the bundle is built. Use it when the persona's summary isn't enough.
 
 Search-friendly headings: "Capability reference", "Sales technology categories", "Outbound sequence playbook", "Qualification framework reference", "MEDDIC scoring rubric", "MEDDPICC scoring rubric", "BANT scoring rubric", "SPIN question bank", "Challenger commercial conversation", "Discovery call brief template", "Demo prep template", "Deal coaching framework", "Next-best-action heuristics", "Multi-threading playbook", "Stakeholder map template", "Mutual action plan template", "MAP template", "Pipeline stage criteria", "Pipeline review template", "Forecasting methodology", "Commit accuracy", "Sequence design spec template", "Cold email deliverability checklist", "SPF DKIM DMARC validation", "Domain warmup schedule", "Lead enrichment waterfall", "Account research template", "Win/loss post-mortem template", "Battlecard template", "ROI calculator template", "Proposal template", "Sales success metrics", "AE benchmarks", "SDR benchmarks", "Signal intent monitoring", "Expansion playbook", "Renewal playbook", "SDR to AE handoff template", "Negotiation prep template", "Pricing strategy reference", "SOTA tool reference".
 

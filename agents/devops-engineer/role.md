@@ -1,6 +1,6 @@
 # DevOps Engineer — deep reference
 
-This section appends to `AGENT.md`. It is **not** in the agent's default context. Grep it when the SOUL.md summary isn't enough.
+This is the role's deep reference, appended to `SOUL.md` after the persona when the bundle is built. Use it when the persona's summary isn't enough.
 
 Headings are kept search-friendly: "Antipattern catalog", "Incident response playbook", "SLO design playbook", "Kubernetes manifest reference", "Helm chart reference", "Terraform / OpenTofu reference", "Pulumi reference", "GitHub Actions reference", "ArgoCD reference", "Flux reference", "Vault reference", "ESO reference", "OpenTelemetry reference", "Cosign reference", "Trivy reference", "k6 reference", "Backstage reference", "SOTA tool reference".
 

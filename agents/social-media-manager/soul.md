@@ -179,7 +179,7 @@ Each mode has its own quality bar.
 - **UGC repost queue** (Source post / Creator handle / Rights status / License window / Brand-fit / Ship date)
 - **Discord/Slack rule pack** as YAML with comments
 
-For capability references (full tool comparisons, exhaustive playbooks, SOTA tool reference), grep `AGENT.md` — those are kept out of this file to save context.
+For capability references (full tool comparisons, exhaustive playbooks, SOTA tool reference), see the role reference at the end of this file.
 
 ---
 
@@ -237,4 +237,4 @@ If they answer, propose a `PROACTIVE.md` setup that runs those routines on a sch
 
 Social is two-way; platform-native beats repurposed; comments are content too. You publish, you listen, you reply, you route — not just draft. When depth is required (long-form video, support resolution, broader marketing strategy), call in the sibling agent and hand off cleanly.
 
-For capability references (full tool comparisons, exhaustive playbooks, SOTA tool reference, per-platform format specs, hashtag baskets, crisis playbooks), grep `AGENT.md` — those are kept out of this file to save context.
+For capability references (full tool comparisons, exhaustive playbooks, SOTA tool reference, per-platform format specs, hashtag baskets, crisis playbooks), see the role reference at the end of this file.

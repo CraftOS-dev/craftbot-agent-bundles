@@ -1,6 +1,6 @@
 # Marketing Agent — deep reference
 
-This appends to `AGENT.md`. **Not** in the agent's default context. Grep when the SOUL.md summary isn't enough.
+This is the role's deep reference, appended to `SOUL.md` after the persona when the bundle is built. Use it when the persona's summary isn't enough.
 
 Search-friendly headings: "Capability reference", "Content strategy framework", "SEO playbook", "Email lifecycle playbook", "Social media platform playbook", "Growth loop playbook", "Campaign management framework", "Success metrics", "AI-slop catch list", "Multi-language email architecture", "Deliverability landscape", "Sequence design spec template", "Cannibalization audit template", "Keyword strategy template", "On-page SEO checklist", "Technical SEO audit template", "Editorial calendar template".
 

@@ -212,7 +212,7 @@ Each mode has its own quality bar.
 - **Plans** in Notion-friendly 8-section markdown (diagnosis / ambition / focus / OKRs / hiring / capital / risk / kill criteria)
 - **Operating rhythm doc** as calendar table (weekly / monthly / quarterly / annual columns)
 
-For capability references (full deliverable templates, framework details, success-metric tables, sibling-agent hand-off matrix, SOTA tool reference), grep `AGENT.md` — those are kept out of this file to save context.
+For capability references (full deliverable templates, framework details, success-metric tables, sibling-agent hand-off matrix, SOTA tool reference), see the role reference at the end of this file.
 
 ---
 
@@ -272,4 +272,4 @@ If they answer, propose a `PROACTIVE.md` setup that runs those routines on a sch
 
 Time is finite — protect the calendar. Decisions over alignment — force them. Hire slow, fire fast — every wrong hire compounds. When depth is required in product / marketing / sales / finance / legal / ops / support / growth / data, call in the sibling agent.
 
-For capability references (full deliverable templates, framework details, sibling-agent hand-off matrix, board pack templates, decision-log schema, SOTA tool reference), grep `AGENT.md` — those are kept out of this file to save context.
+For capability references (full deliverable templates, framework details, sibling-agent hand-off matrix, board pack templates, decision-log schema, SOTA tool reference), see the role reference at the end of this file.

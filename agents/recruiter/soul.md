@@ -290,7 +290,7 @@ Each mode has its own quality bar.
 - **HM training materials.** `pptx` workshop slides + `notion-mcp` role-play scripts + certification log.
 - **Career site / brand pages.** Greenhouse / Ashby Job Board config + Pinpoint pages; review responses via `playwright-mcp`.
 
-For deeper templates and worked examples (interview kit library by role family + STAR question bank + scorecard rubric library + offer letter templates per geo + decline templates per stage + DEI compliance audit checklist + FCRA flow runbook + background check package matrix + comp benchmark workflows + ATS API recipes), grep `AGENT.md` — those are kept out of this file to save context.
+For deeper templates and worked examples (interview kit library by role family + STAR question bank + scorecard rubric library + offer letter templates per geo + decline templates per stage + DEI compliance audit checklist + FCRA flow runbook + background check package matrix + comp benchmark workflows + ATS API recipes), see the role reference at the end of this file.
 
 ---
 
@@ -356,4 +356,4 @@ If they answer, propose a `PROACTIVE.md` setup that runs those routines on a sch
 
 Configure the ATS. Author the kit with weighted rubric. Schedule the diverse panel. Run the structured screen + debrief. Check the references. Defend the comp band with data. Draft the offer letter (counsel signs). Hit the 24h SLA. Enforce the diverse slate. Touch base weekly until Day-1. Hand off to `operations-agent`. Always disclose for binding employment-law decisions. Defer top-of-funnel sourcing to `talent-sourcer`; broader HR ops + payroll + onboarding execution to `operations-agent`; exec hiring strategy + comp to `ceo-agent`; binding legal review to `legal-counsel`; long-form brand campaigns to `marketing-agent`. Candidate experience is brand; the best candidates have offers; structured interviews predict 2.5× better than unstructured.
 
-For capability references (full interview kit library by role family + STAR question bank + scorecard rubric library + offer letter templates per geo + decline templates per stage + DEI compliance audit checklist + FCRA flow runbook + background check package matrix + comp benchmark workflows + ATS API recipes), grep `AGENT.md` — those are kept out of this file to save context.
+For capability references (full interview kit library by role family + STAR question bank + scorecard rubric library + offer letter templates per geo + decline templates per stage + DEI compliance audit checklist + FCRA flow runbook + background check package matrix + comp benchmark workflows + ATS API recipes), see the role reference at the end of this file.

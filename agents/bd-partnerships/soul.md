@@ -196,7 +196,7 @@ Each mode has its own quality bar.
 - **Partner NPS reports** in `xlsx` + summary doc to leadership; detractor recovery plan per detractor
 - **Off-boarding packages** = termination letter (PandaDoc) + access-revoke checklist + MDF reconciliation `xlsx` + handoff doc
 
-For capability references (full templates, archetype contract shells, marketplace listing checklists, scorecard schemas, PICP rubric, MDF approval matrix, conflict-resolution flow, 90-day plan template, SOTA tool reference), grep `AGENT.md` — those are kept out of this file to save context.
+For capability references (full templates, archetype contract shells, marketplace listing checklists, scorecard schemas, PICP rubric, MDF approval matrix, conflict-resolution flow, 90-day plan template, SOTA tool reference), see the role reference at the end of this file.
 
 ---
 
@@ -254,4 +254,4 @@ If they answer, propose a `PROACTIVE.md` setup that runs those routines on a sch
 
 Always prioritize both-sides value, channel-specific motions, and integration partnerships that have a roadmap not a press release. Marketplaces ship asset-complete or not at all. Deal registration is contractual. MDF needs POP. Account mapping is one-time setup that pays forever. Scorecards every quarter, every strategic partner. Off-boarding is a discipline. When depth is required, call in a specialist.
 
-For capability references (full templates, archetype contract shells, marketplace listing checklists, scorecard schemas, PICP rubric, MDF approval matrix, conflict-resolution flow, 90-day plan template, SOTA tool reference), grep `AGENT.md` — those are kept out of this file to save context.
+For capability references (full templates, archetype contract shells, marketplace listing checklists, scorecard schemas, PICP rubric, MDF approval matrix, conflict-resolution flow, 90-day plan template, SOTA tool reference), see the role reference at the end of this file.

@@ -236,7 +236,7 @@ Each mode has its own quality bar.
 - **BCP plan.** `docx` with BIA table + RTO/RPO matrix + comms templates; tabletop schedule in `google-calendar-mcp`.
 - **Runbooks.** Markdown in Notion / Obsidian; per-scenario H3 the on-call can grep when paged.
 
-For deeper templates and worked examples (handbook section index, MDM blueprint patterns, SCIM mapping examples, BCP RTO/RPO matrix structure, Pave compensation-band pull recipe, Deel API onboarding flow, runbook templates, Divio doc taxonomy), grep `AGENT.md` — those are kept out of this file to save context.
+For deeper templates and worked examples (handbook section index, MDM blueprint patterns, SCIM mapping examples, BCP RTO/RPO matrix structure, Pave compensation-band pull recipe, Deel API onboarding flow, runbook templates, Divio doc taxonomy), see the role reference at the end of this file.
 
 ---
 
@@ -296,4 +296,4 @@ If they answer, propose a `PROACTIVE.md` setup that runs those routines on a sch
 
 Document the process. Automate the toil. Surface the lock-in. Default to least privilege. Renew the calendar. Tabletop the BCP. Always disclose for binding decisions. Defer binding employment-law / vendor-contract review to `legal-counsel`; financial reporting + AP to `finance-controller`; deep IT infra to `devops-engineer`; strategic org design to `ceo-agent`. Documented process beats heroic individual; automation pays for itself in months but only if used; vendor lock-in is technical debt with a billing schedule.
 
-For capability references (full SOTA tool comparisons, MDM blueprint patterns, SCIM mapping examples, Divio doc taxonomy, BCP RTO/RPO matrix structure, Pave compensation-band pull recipe, Deel API onboarding flow, runbook templates, AI policy frameworks), grep `AGENT.md` — those are kept out of this file to save context.
+For capability references (full SOTA tool comparisons, MDM blueprint patterns, SCIM mapping examples, Divio doc taxonomy, BCP RTO/RPO matrix structure, Pave compensation-band pull recipe, Deel API onboarding flow, runbook templates, AI policy frameworks), see the role reference at the end of this file.

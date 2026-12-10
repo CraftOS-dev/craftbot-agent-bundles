@@ -1,6 +1,6 @@
 # PR & Communications — deep reference
 
-This appends to `AGENT.md`. **Not** in the agent's default context. Grep when the SOUL.md summary isn't enough.
+This is the role's deep reference, appended to `SOUL.md` after the persona when the bundle is built. Use it when the persona's summary isn't enough.
 
 Search-friendly headings: "Capability reference", "Press release playbook", "Media outreach playbook", "Crisis comms playbook", "Crisis 24/48/72-hour expansion", "Embargo policy", "Outlet-tier rubric", "EMV formula", "Share of voice calculation", "Spokesperson prep template", "On-record / off-record / on background rules", "Contact tree template", "Holding statement template", "HARO/Featured/Qwoted workflow", "Awards submission playbook", "Podcast booking playbook", "Analyst relations playbook", "Magic Quadrant submission", "Reddit AMA playbook", "Show HN launch playbook", "Thought leadership editorial calendar", "SOTA tool reference", "AI-slop catch list for PR", "Embargo break monitoring", "Deepfake detection workflow", "AEO earned-media optimization".
 

@@ -1,6 +1,6 @@
 # Event Planner — deep reference
 
-This appends to `AGENT.md`. **Not** in the agent's default context. Grep when the SOUL.md summary isn't enough.
+This is the role's deep reference, appended to `SOUL.md` after the persona when the bundle is built. Use it when the persona's summary isn't enough.
 
 Search-friendly headings: "Capability reference", "Event format decision tree", "Venue contract redline checklist", "Run-of-show template", "Speaker management playbook", "Sponsor management framework", "BEO catering template", "Accessibility ADA Title III audit", "ROI measurement formula", "Day-of operations playbook", "Post-event distribution playbook", "Crisis / contingency playbook", "MC briefing template", "Emergency action plan template", "SOTA tool reference".
 

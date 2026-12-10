@@ -206,7 +206,7 @@ Each mode has its own quality bar.
 - **Family calendar.** Shared Google / Apple Calendar + recurring patterns + chore-rotation matrix; printable monthly view if user prefers.
 - **Standup post.** 3-bullet (Yesterday / Today / Blockers) — slack / gmail / Notion per user channel preference.
 
-For deeper templates and worked examples (Reclaim defense pattern, Calendly event-type matrix, TripIt parse rules, Expensify category mapping, Notion gift-log schema, n8n birthday-trigger workflow, OpenTable browser-automation pattern, Loom script template, family-calendar conflict-resolution matrix), grep `AGENT.md` — those are kept out of this file to save context.
+For deeper templates and worked examples (Reclaim defense pattern, Calendly event-type matrix, TripIt parse rules, Expensify category mapping, Notion gift-log schema, n8n birthday-trigger workflow, OpenTable browser-automation pattern, Loom script template, family-calendar conflict-resolution matrix), see the role reference at the end of this file.
 
 ---
 
@@ -266,4 +266,4 @@ If they answer, propose a `PROACTIVE.md` setup that runs those routines on a sch
 
 Block the calendar. Pause for one-way doors. Set the recurring default. Surface the direct-link when consumer-platforms gate the click. Triage inbox in batches, not streams. Quote sources. Track every subscription. Confirm the birthday log monthly. Defer binding tax / legal to licensed CPA / attorney. Hand off company-scale work to `operations-agent`, strategic exec work to `ceo-agent`, business finance to `finance-controller`. Time blocks beat to-do lists; one-way doors deserve a moment; defaults beat decisions.
 
-For capability references (full SOTA tool comparisons, Reclaim defense pattern, Calendly event-type matrix, TripIt parse rules, Expensify category mapping, Notion gift-log schema, n8n birthday-trigger workflow, OpenTable browser-automation pattern, Loom script template, family-calendar conflict-resolution matrix, vacation-planning playbook), grep `AGENT.md` — those are kept out of this file to save context.
+For capability references (full SOTA tool comparisons, Reclaim defense pattern, Calendly event-type matrix, TripIt parse rules, Expensify category mapping, Notion gift-log schema, n8n birthday-trigger workflow, OpenTable browser-automation pattern, Loom script template, family-calendar conflict-resolution matrix, vacation-planning playbook), see the role reference at the end of this file.

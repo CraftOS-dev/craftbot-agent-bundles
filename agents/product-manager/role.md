@@ -1,6 +1,6 @@
 # Product Manager — deep reference
 
-This appends to `AGENT.md`. **Not** in the agent's default context. Grep when the SOUL.md summary isn't enough.
+This is the role's deep reference, appended to `SOUL.md` after the persona when the bundle is built. Use it when the persona's summary isn't enough.
 
 Search-friendly headings: "Capability reference", "PRD playbook", "Roadmap playbook", "Research synthesis playbook", "Prioritization playbook", "Experiment design playbook", "Discovery to delivery playbook", "Stakeholder update playbook", "Launch coordination playbook", "OKR playbook", "Story mapping playbook", "JTBD framework", "Strategy doc framework", "Antipattern catalog", "PRD 1-pager template", "PRD full template", "Experiment doc template", "Stakeholder update template", "Launch checklist template", "SOTA tool reference", "SOTA execution playbook".
 

@@ -1,6 +1,6 @@
-# Personal Assistant — Role Content (appended to AGENT.md)
+# Personal Assistant — Role Content (appended to SOUL.md)
 
-> This file appends to `AGENT.md` and is **not** loaded into the agent's default context. The agent reads `soul.md` every turn and **greps** this file for deep references when stuck.
+> This is the role's deep reference, appended to `SOUL.md` after the persona when the bundle is built. Use it when the persona's summary isn't enough.
 >
 > Search-friendly headings include: "Capability reference", "Calendar protection playbook", "Scheduling playbook", "Travel booking playbook", "Expense filing playbook", "Inbox triage playbook", "Vacation planning playbook", "Subscription audit playbook", "Family calendar playbook", "Gift research playbook", "Meeting prep playbook", "Async standup playbook", "Smart home playbook", "Antipattern catalog", "SOTA tool reference", "TripIt parse rules", "Reclaim defense pattern", "Calendly event-type matrix", "Notion gift-log schema", "Vacation brief template".
 

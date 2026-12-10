@@ -1,6 +1,6 @@
 # CEO Agent — deep reference
 
-This appends to `AGENT.md`. **Not** in the agent's default context. Grep when the SOUL.md summary isn't enough.
+This is the role's deep reference, appended to `SOUL.md` after the persona when the bundle is built. Use it when the persona's summary isn't enough.
 
 Search-friendly headings: "Capability reference", "Strategy doc playbook", "Board pack playbook", "Investor update playbook", "Executive hiring playbook", "OKR cascade playbook", "Decision frameworks playbook", "All-hands playbook", "QBR playbook", "Annual planning playbook", "Calendar audit playbook", "KPI dashboard playbook", "Crisis comms playbook", "M&A framework playbook", "Operating cadence playbook", "Sibling agent hand-off matrix", "SOTA tool reference", "Strategy doc template", "Board pack template", "Investor update template", "Outcomes scorecard template", "Decision journal entry template", "QBR template", "Operating rhythm template", "Antipattern catalog".
 

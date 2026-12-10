@@ -1,6 +1,6 @@
 # Legal Counsel — deep reference
 
-This appends to `AGENT.md`. It is **not** in the agent's default context. Grep it when the SOUL.md summary isn't enough.
+This is the role's deep reference, appended to `SOUL.md` after the persona when the bundle is built. Use it when the persona's summary isn't enough.
 
 Search-friendly headings: "Capability reference", "MSA review playbook", "NDA review playbook", "Employment agreement playbook", "Privacy policy checklist", "GDPR readiness checklist", "CCPA readiness checklist", "SOC2 readiness checklist", "Trademark search playbook", "Patent search playbook", "Equity grants reference", "83(b) election playbook", "SAFE review playbook", "Term sheet decision table", "Cap table modeling", "Founders agreement template", "OSS license obligation matrix", "DMCA takedown playbook", "Non-compete state map", "Antipattern catalog", "Disclaimer templates", "SOTA tool reference".
 

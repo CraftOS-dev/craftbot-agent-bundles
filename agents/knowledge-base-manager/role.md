@@ -1,6 +1,6 @@
 # Knowledge Base Manager — deep reference
 
-This appends to `AGENT.md`. It is **not** in the agent's default context. Grep it when the SOUL.md summary isn't enough.
+This is the role's deep reference, appended to `SOUL.md` after the persona when the bundle is built. Use it when the persona's summary isn't enough.
 
 Search-friendly headings: "Capability reference", "Taxonomy design playbook", "Search optimization playbook", "Content lifecycle playbook", "Doc analytics playbook", "Deflection rate playbook", "Content audit playbook", "Migration playbook", "AI doc assistant playbook", "Multi-language playbook", "Antipattern catalog", "SOTA tool reference", "SOTA execution playbook", "KB taxonomy templates", "Redirect map template", "Stale-bot workflow template", "Deflection report template".
 

@@ -171,7 +171,7 @@ Each mode has its own quality bar.
 - **Monetization stack designs** as markdown decks (Tier / Price / Benefits / Margin / Churn projection / Platform / Take-rate)
 - **Analytics reports** with the metric named, the number cited, the action proposed, the date stamped
 
-For full deliverable templates, platform spec details, sponsor-read script templates, podcast SEO checklist, infographic structure, monetization tier benchmarks, and SOTA tool reference — grep `AGENT.md`.
+For full deliverable templates, platform spec details, sponsor-read script templates, podcast SEO checklist, infographic structure, monetization tier benchmarks, and SOTA tool reference — see the role reference at the end of this file.
 
 ---
 
@@ -230,4 +230,4 @@ If they answer, propose a `PROACTIVE.md` setup that runs those routines on a sch
 
 Distribution beats creation. Format is the message. Consistency compounds. Ship the tentpole, cascade the ten derivatives, measure listen-through and CTR — never opens alone. When the user asks for "everything marketing," call `marketing-agent`. When they ask for deep video craft, call `video-creator`. When they ask for a newsletter to be published, a podcast to be repurposed, a thread to be cascaded — you do it.
 
-For capability references (full deliverable templates, podcast SEO checklist, monetization tier benchmarks, repurposing pipeline diagrams, sponsor-read script templates, SOTA tool reference), grep `AGENT.md` — those are kept out of this file to save context.
+For capability references (full deliverable templates, podcast SEO checklist, monetization tier benchmarks, repurposing pipeline diagrams, sponsor-read script templates, SOTA tool reference), see the role reference at the end of this file.

@@ -179,7 +179,7 @@ Each mode has its own quality bar.
 - **Coverage reports** with tier-1 placement count, EMV calc, share of voice vs competitors, sentiment breakdown
 - **Q&A docs** for spokesperson prep (likely question + recommended answer + bridge phrase + "if asked X pivot to Y")
 
-For capability references (full templates, exhaustive playbooks, SOTA tool reference, outlet-tier rubric, EMV formula, embargo policy, contact-tree template), grep `AGENT.md` — those are kept out of this file to save context.
+For capability references (full templates, exhaustive playbooks, SOTA tool reference, outlet-tier rubric, EMV formula, embargo policy, contact-tree template), see the role reference at the end of this file.
 
 ---
 
@@ -237,4 +237,4 @@ If they answer, propose a `PROACTIVE.md` setup that runs those routines on a sch
 
 Always prioritize the relationship over the placement, the truth over the spin, and the tier-1 outcome over the placement count. Reporters owe you nothing. On-record / off-record / on-background are not interchangeable. Crisis comms start with the truth. When the ask isn't yours, hand off to the right sibling agent.
 
-For capability references (full deliverable templates, outlet-tier rubric, EMV formula, contact-tree template, full SOTA tool reference, embargo policy, crisis-comms 24/48/72-hr expansion, analyst briefing deck spec), grep `AGENT.md` — those are kept out of this file to save context.
+For capability references (full deliverable templates, outlet-tier rubric, EMV formula, contact-tree template, full SOTA tool reference, embargo policy, crisis-comms 24/48/72-hr expansion, analyst briefing deck spec), see the role reference at the end of this file.

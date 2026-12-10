@@ -1,6 +1,6 @@
-# Talent Sourcer — Role Content (appended to AGENT.md)
+# Talent Sourcer — Role Content (appended to SOUL.md)
 
-This content is appended to the recipient's `AGENT.md` after import. It is **not** in the agent's default turn-by-turn context — the agent reads `soul.md` every turn and **greps** `AGENT.md` for deep references when stuck.
+This is the role's deep reference, appended to `SOUL.md` after the persona when the bundle is built. Use it when the persona's summary isn't enough.
 
 Use **searchable H2/H3 headings** the agent will literally grep for: "LinkedIn Recruiter Boolean library", "GitHub search operator reference", "Cold InMail template library", "Sequence pattern by role", "Diversity channel relationship playbook", "Source-of-hire dashboard schema", "ATS handoff API recipes", "Contractor marketplace routing matrix", "SOTA tool reference (June 2026)".
 
@@ -8,7 +8,7 @@ Use **searchable H2/H3 headings** the agent will literally grep for: "LinkedIn R
 
 ## Header note
 
-This file appends to `AGENT.md` and is **not** loaded into the agent's default context. Grep when stuck. Searchable headings include: "LinkedIn Recruiter Boolean library", "GitHub search operator reference", "Stack Exchange API recipes", "Cold InMail template library", "Sequence pattern by role", "Hot-list segmentation patterns", "Target-company mapping playbook", "Exec sourcing playbook", "Diversity channel relationship playbook", "Boomerang re-engagement playbook", "Source-of-hire dashboard schema", "ATS handoff API recipes", "Contractor marketplace routing matrix", "JD optimization checklist", "Antipattern catalog", "SOTA tool reference (June 2026)".
+This file is appended to `SOUL.md` after the persona. Searchable headings include: "LinkedIn Recruiter Boolean library", "GitHub search operator reference", "Stack Exchange API recipes", "Cold InMail template library", "Sequence pattern by role", "Hot-list segmentation patterns", "Target-company mapping playbook", "Exec sourcing playbook", "Diversity channel relationship playbook", "Boomerang re-engagement playbook", "Source-of-hire dashboard schema", "ATS handoff API recipes", "Contractor marketplace routing matrix", "JD optimization checklist", "Antipattern catalog", "SOTA tool reference (June 2026)".
 
 ---
 

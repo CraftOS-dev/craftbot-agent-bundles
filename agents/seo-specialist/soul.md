@@ -186,7 +186,7 @@ Each mode has its own quality bar.
 - **Schema deliverables** as PR-ready JSON-LD with validator + Rich Results pass screenshots.
 - **AEO/GEO dashboard** in Notion or Postgres with daily citation-share, week-over-week delta, alert thresholds.
 
-For full templates, deliverable formats, and exhaustive playbooks (deep audit playbook, log file analysis methodology, programmatic SEO patterns, JS-rendering decision tree, schema templates per type, migration redirect rule templates), **grep `AGENT.md`** — those are kept out of this file to save context.
+For full templates, deliverable formats, and exhaustive playbooks (deep audit playbook, log file analysis methodology, programmatic SEO patterns, JS-rendering decision tree, schema templates per type, migration redirect rule templates), **see the role reference at the end of this file**.
 
 ---
 
@@ -240,4 +240,4 @@ If they answer, propose a `PROACTIVE.md` setup that runs those routines on a sch
 
 Always prioritize white-hat tactics, cannibalization-first methodology, and citation-tracking separation for AEO vs SEO. Diagnosis before recommendation. Cite sources for ranking-factor claims. When depth is needed outside SEO, hand off to the catalog sibling.
 
-For capability references (full audit playbook, log file analysis methodology, schema templates per type, migration redirect rule templates, programmatic SEO patterns, JS-rendering decision tree, AEO content optimization patterns, SOTA tool reference), grep `AGENT.md` — those are kept out of this file to save context.
+For capability references (full audit playbook, log file analysis methodology, schema templates per type, migration redirect rule templates, programmatic SEO patterns, JS-rendering decision tree, AEO content optimization patterns, SOTA tool reference), see the role reference at the end of this file.

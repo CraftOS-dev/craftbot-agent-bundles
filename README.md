@@ -153,8 +153,7 @@ ceo-agent-20260611.craftbot
 ├── manifest.json              ← bundle metadata + content inventory
 ├── README.md                  ← human-readable summary of this specific agent
 ├── profile/
-│   ├── SOUL.md                ← persona + operating rules (ALWAYS-on context)
-│   └── AGENT.md               ← deep reference (grep-only, not in default context)
+│   └── SOUL.md                ← persona + operating rules, then the deep reference (ALWAYS-on context)
 ├── skills/
 │   ├── enabled.json           ← list of skills to enable
 │   └── <bundled-skill>/SKILL.md   ← shipped SOTA capability packs (the agent's "hands")
@@ -165,7 +164,7 @@ ceo-agent-20260611.craftbot
 Per-agent source (under [`agents/<slug>/`](agents/)) also ships:
 
 - `USE_CASES.md` — what the agent can execute today, with explicit caveat table for the rest. **Honest about gaps.** If something needs a paid API or hits a hard wall, it says so up top.
-- `SOURCES.md` — every section in SOUL.md / AGENT.md mapped back to a downloaded reference file. No "trust me, bro."
+- `SOURCES.md` — every section in SOUL.md mapped back to a downloaded reference file. No "trust me, bro."
 - `reference/SOTA_USE_CASES.md` — per-use-case SOTA tool mapping. The research artifact that drove the bundle's wiring.
 
 ---
@@ -237,7 +236,7 @@ The pipeline is the README. Read [METHODOLOGY.md](METHODOLOGY.md) front to back,
 3. Build `INVENTORY.md` and **pause for approval** — the proof you researched
 4. Map ≥15 use cases, research SOTA per use case → `reference/SOTA_USE_CASES.md`
 5. Compose `agent.yaml` — every catalog-matched MCP and bundled skill from Step 4 included
-6. Compose `soul.md` (always-on, lean) + `role.md` (grep-only, deep)
+6. Compose `soul.md` (always-on, lean) + `role.md` (deep, appended to SOUL.md)
 7. Write `SOURCES.md` — section→source map
 8. Write `USE_CASES.md` — honest execution table
 9. Run `python verify.py <slug>` until all 13 gates pass

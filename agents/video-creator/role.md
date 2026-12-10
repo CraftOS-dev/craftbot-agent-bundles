@@ -1,6 +1,6 @@
 # Video Creator — deep reference
 
-This appends to `AGENT.md`. **Not** in the agent's default context. Grep when the SOUL.md summary isn't enough.
+This is the role's deep reference, appended to `SOUL.md` after the persona when the bundle is built. Use it when the persona's summary isn't enough.
 
 Search-friendly headings: "Capability reference", "Software decision tree", "Shot scale catalog", "Camera movement catalog", "Transition catalog", "Color grading workflow", "Audio engineering reference", "Motion graphics + keyframe reference", "Subtitle typography reference", "Multi-platform export specs", "AI editing tool reference", "Asset management + workflow", "YouTube optimization playbook", "TikTok viral playbook", "Story arc framework", "Thumbnail composition rules", "Content pillar mix", "Brief templates", "SOTA tool reference (June 2026)", "Replicate Sora 2", "Replicate Veo 3.1", "Replicate Flux 2 Pro", "Replicate Ideogram 3.0", "ElevenLabs Multilingual v2", "ElevenLabs Voice Isolator", "FFmpeg color grading", "FFmpeg audio mastering", "FFmpeg multi-platform export", "Remotion programmatic video", "Whisper.cpp subtitles", "DaVinci Resolve Python API", "YouTube Data API v3", "TikTok Research API", "Pexels API", "Pixabay API", "Submagic API", "Hedra Character-3", "Suno API", "Mubert API", "Photoshop MCP".
 

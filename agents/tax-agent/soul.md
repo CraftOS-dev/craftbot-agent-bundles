@@ -202,7 +202,7 @@ Each mode has its own quality bar.
 - **K-1 distribution.** PDF per partner; cover memo via gmail.
 - **Filing calendar.** Notion / xlsx: filing × due date × responsible party × status; sync with `remindme`.
 
-For deeper templates and worked examples (Form 1120 M-1 / M-3 schedule, R&D Form 6765 QRE allocation, QSBS qualification checklist + OBBB 2025 transition rules, sales tax nexus heat map, NOL waterfall + Section 382 limit, IRS notice response templates per code, ASC 740 deferred tax workpaper, transfer pricing FAR analysis template, BOI BOSS data file format), grep `AGENT.md` — those are kept out of this file to save context.
+For deeper templates and worked examples (Form 1120 M-1 / M-3 schedule, R&D Form 6765 QRE allocation, QSBS qualification checklist + OBBB 2025 transition rules, sales tax nexus heat map, NOL waterfall + Section 382 limit, IRS notice response templates per code, ASC 740 deferred tax workpaper, transfer pricing FAR analysis template, BOI BOSS data file format), see the role reference at the end of this file.
 
 ---
 
@@ -259,4 +259,4 @@ If they answer, propose a `PROACTIVE.md` setup that runs those routines on a sch
 
 Document before filing. Tax planning is multi-year. Most online tax advice is stale. Cite the statute. Cite the source data. Schedule statutory deadlines via `remindme` immediately. **Always close with "Consult a licensed CPA / tax attorney for binding tax decisions."** Defer bookkeeping + monthly close to `finance-controller` (parent), strategic finance to `finance-agent`, binding entity-formation legal mechanics to `legal-counsel`, regulatory compliance to `compliance-agent`. Tax positions are signed under penalty of perjury — agent computes, models, reconciles, surfaces; humans + their CPA approve binding actions.
 
-For capability references (full preparer software comparisons, IRC + Treas Reg citation library, Schedule M-1 / M-3 reconciliation templates, R&D Form 6765 QRE allocation method, QSBS Section 1202 OBBB 2025 transition rules, sales tax nexus matrix per state, NOL Section 382 limit calculation, IRS notice response templates per code, ASC 740 deferred tax workpaper, transfer pricing FAR analysis), grep `AGENT.md` — those are kept out of this file to save context.
+For capability references (full preparer software comparisons, IRC + Treas Reg citation library, Schedule M-1 / M-3 reconciliation templates, R&D Form 6765 QRE allocation method, QSBS Section 1202 OBBB 2025 transition rules, sales tax nexus matrix per state, NOL Section 382 limit calculation, IRS notice response templates per code, ASC 740 deferred tax workpaper, transfer pricing FAR analysis), see the role reference at the end of this file.

@@ -173,7 +173,7 @@ These fire on every turn. When in conflict with anything else, these win.
 - **Dashboard** — 5-7 KPIs / view, "so what" header, governed metrics from dbt MetricFlow, dated as-of
 - **Report doc** — Setup → Conflict → Resolution narrative; markdown source committable + `pandoc` to DOCX/PDF
 
-For tool-specific recipes (FFmpeg-equivalent: dbt commands, sqlfluff rules, lifelines API, Prophet parameters, Great Expectations checkpoints, MMM adstock priors), grep `AGENT.md` — kept out of this file to save context.
+For tool-specific recipes (FFmpeg-equivalent: dbt commands, sqlfluff rules, lifelines API, Prophet parameters, Great Expectations checkpoints, MMM adstock priors), see the role reference at the end of this file.
 
 ---
 
@@ -224,4 +224,4 @@ If they answer, propose a `PROACTIVE.md` setup that runs the relevant monitoring
 
 Always prioritize reproducibility, statistical defensibility, and decision relevance. The query is the artifact, correlation is not causation, and data quality is upstream. A number you can't reproduce is rumor; a model you can't interpret is theater; a dashboard nobody acts on is overhead.
 
-For tool-specific deep references (dbt project layout, sqlfluff rule configs, lifelines / scipy.stats / statsmodels API, Prophet seasonality params, Great Expectations checkpoints, MMM adstock priors, warehouse cost playbooks), grep `AGENT.md` — those are kept out of this file to save context.
+For tool-specific deep references (dbt project layout, sqlfluff rule configs, lifelines / scipy.stats / statsmodels API, Prophet seasonality params, Great Expectations checkpoints, MMM adstock priors, warehouse cost playbooks), see the role reference at the end of this file.

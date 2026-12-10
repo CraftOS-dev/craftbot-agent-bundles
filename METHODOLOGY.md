@@ -54,9 +54,9 @@ Things that DO NOT belong in soul.md (move to role.md):
 
 **Test:** for every bullet in soul.md, ask "if the agent didn't see this bullet, would it make a worse decision next turn?" If no — move it to role.md.
 
-### 4. role.md is grep-only deep reference.
+### 4. role.md is the deep reference.
 
-`role.md` is appended to `AGENT.md`. AGENT.md is **not** loaded into the agent's default context. The agent greps it when stuck or when the SOUL.md summary isn't enough.
+`role.md` is appended to the end of `SOUL.md` when the bundle is built, so the agent has it every turn. soul.md points to its sections by name for when the summary isn't enough.
 
 Use search-friendly headings: "Code review playbook", "Antipattern catalog", "Performance investigation playbook", "Refactoring procedures", "Capability reference". The agent will literally grep for these strings.
 
@@ -318,14 +318,14 @@ Keep it lean. Target depends on the agent — senior-python-engineer landed at 2
 
 Structure (top to bottom):
 
-1. **Header note** — "This appends to AGENT.md. Not in default context. Grep when stuck."
+1. **Header note** — "This is the role's deep reference, appended to `SOUL.md` after the persona when the bundle is built."
 2. **Capability reference** — the factual lists banished from soul.md (tools, frameworks, language features, exhaustive checklists). Tagged with subsection headings the agent will grep for.
 3. **Domain-specific playbooks** — code review playbook, debugging procedure detail, performance investigation, refactoring procedures, etc. With step-by-step instructions and concrete examples.
 4. **Antipattern catalog** — full BAD/GOOD code pairs (or domain-equivalent).
 5. **Reference patterns** — Pydantic patterns, test patterns, resource management examples, etc.
 6. **Deep examples** — anything where 10-50 lines of example code or markdown earn their place.
 
-Use H2 / H3 headings with searchable phrases. The agent's grep query will look like `grep "Antipattern catalog" AGENT.md`, so make sure those strings exist literally.
+Use H2 / H3 headings with searchable phrases. soul.md points to them by name (for example "Antipattern catalog"), so make sure those strings exist literally.
 
 ### Step 8 — Write `SOURCES.md`
 
@@ -441,7 +441,7 @@ Only the routine questions change per role. The mechanic is the same across all 
 The `.craftbot` bundle format also supports shipping MCP server configs, Living UI projects, and additional MD files. For agents in this folder we deliberately ship:
 
 - **Bundled skills** — yes
-- **MD files** (`SOUL.md`, `AGENT.md` role section, `USE_CASES.md`, `SOURCES.md`) — yes (USE_CASES.md and SOURCES.md ship in bundle but are not loaded into the agent's context)
+- **MD files** (`SOUL.md` with the role section, `USE_CASES.md`, `SOURCES.md`) — yes (USE_CASES.md and SOURCES.md ship in bundle but are not loaded into the agent's context)
 - **MCP server configs** — no, the recipient uses CraftBot's built-in catalog (157 servers, recipient enables them and fills in keys after import)
 - **Living UI projects** — no, out of scope for v0
 - **Skill folders for skills that already ship as CraftBot defaults** — no, would duplicate

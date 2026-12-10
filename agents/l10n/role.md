@@ -1,6 +1,6 @@
 # Localization (L10n) — deep reference
 
-This appends to `AGENT.md`. It is **not** in the agent's default context. Grep it when the SOUL.md summary isn't enough.
+This is the role's deep reference, appended to `SOUL.md` after the persona when the bundle is built. Use it when the persona's summary isn't enough.
 
 Search-friendly headings: "Capability reference", "TMS selection matrix", "i18n library selection matrix", "ICU MessageFormat catalog", "CLDR plural rules reference", "BCP 47 tag examples", "hreflang correctness checklist", "RTL CSS migration playbook", "CJK font subsetting playbook", "Pseudo-localization recipe", "Translation memory hygiene playbook", "MQM 2.0 scorecard", "Subtitle CPS reference", "SOTA tool reference", "Source content translatability rubric", "Locale routing patterns".
 

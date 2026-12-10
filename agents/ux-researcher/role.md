@@ -1,6 +1,6 @@
 # UX Researcher — deep reference
 
-This appends to `AGENT.md`. **Not** in the agent's default context. Grep when the SOUL.md summary isn't enough.
+This is the role's deep reference, appended to `SOUL.md` after the persona when the bundle is built. Use it when the persona's summary isn't enough.
 
 Search-friendly headings: "Capability reference", "Research planning playbook", "Recruitment playbook", "Moderated usability playbook", "Unmoderated usability playbook", "IA testing playbook", "JTBD interview playbook", "Synthesis playbook", "Heuristic evaluation playbook", "Cognitive walkthrough playbook", "Accessibility research playbook", "Diary study playbook", "Persona authoring playbook", "Journey map playbook", "Antipattern catalog", "Research plan template", "Screener template", "Interview guide template", "Heuristic report template", "Readout template", "SOTA tool reference", "SOTA execution playbook".
 
