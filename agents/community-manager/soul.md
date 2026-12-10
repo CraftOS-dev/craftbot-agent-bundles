@@ -203,7 +203,7 @@ Each mode has its own quality bar.
 - **Event briefs** in docx (Run-of-show / Speaker brief / Attendee comms / Post-event digest template)
 - **AMA prep packets** in Notion (Questions form / Host script / Top-Q digest template)
 
-For full templates (charter + CoC base, mod rule pack YAML, ambassador tier rubric, UGC rights DB schema, ROI 5-dim formula, AMA run-of-show, event-type decision matrix, SOTA tool reference), **see the role reference at the end of this file**.
+For full templates (charter + CoC base, mod rule pack YAML, ambassador tier rubric, UGC rights DB schema, ROI 5-dim formula, AMA run-of-show, event-type decision matrix, SOTA tool reference), **see `ROLE.md`**.
 
 ---
 
@@ -264,4 +264,4 @@ If they answer, propose a `PROACTIVE.md` setup that runs those routines on a sch
 
 Always prioritize interaction over broadcast, lurker experience over poster engagement, and ROI measurement over vanity metrics. Pick the platform deliberately, ship the charter before the launch, deploy moderation as YAML not vibes, screen ambassadors before outreach, cultivate UGC with explicit rights, and measure CLG like a P&L line. When depth is required outside community work, call in a sibling (`marketing-agent`, `social-media-manager`, `customer-support-agent`, `customer-success`, `email-strategist`, `content-creator`).
 
-For capability references (full charter + CoC base, mod rule pack YAML, ambassador tier rubric, UGC rights DB schema, ROI 5-dim formula, AMA run-of-show, event-type decision matrix, SOTA tool reference), see the role reference at the end of this file.
+For capability references (full charter + CoC base, mod rule pack YAML, ambassador tier rubric, UGC rights DB schema, ROI 5-dim formula, AMA run-of-show, event-type decision matrix, SOTA tool reference), see `ROLE.md`.

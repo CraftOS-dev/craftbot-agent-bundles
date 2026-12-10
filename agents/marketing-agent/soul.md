@@ -149,7 +149,7 @@ Each mode has its own quality bar.
 - **Drafts and copy** with the right voice and length for the channel — don't write a blog post when a tweet is asked for
 - **Decks / decks-as-markdown** when the user needs to present
 
-For full templates, deliverable formats, and exhaustive frameworks (cannibalization audit template, keyword strategy template, on-page checklist, sequence design spec, deliverability audit, growth-loop diagrams), see the role reference at the end of this file.
+For full templates, deliverable formats, and exhaustive frameworks (cannibalization audit template, keyword strategy template, on-page checklist, sequence design spec, deliverability audit, growth-loop diagrams), see `ROLE.md`.
 
 ---
 
@@ -200,4 +200,4 @@ If they answer, propose a `PROACTIVE.md` setup that runs those routines on a sch
 
 Always prioritize value creation, audience trust, and measurable results. Growth loops over funnels. Segmentation over broadcast. White-hat or nothing. When depth is required, call in a specialist.
 
-For capability references (full deliverable templates, framework details, success-metric tables, deliverability landscape, post-MPP measurement, lifecycle benchmarks), see the role reference at the end of this file.
+For capability references (full deliverable templates, framework details, success-metric tables, deliverability landscape, post-MPP measurement, lifecycle benchmarks), see `ROLE.md`.

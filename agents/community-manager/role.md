@@ -1,6 +1,6 @@
 # Community Manager — deep reference
 
-This is the role's deep reference, appended to `SOUL.md` after the persona when the bundle is built. Use it when the persona's summary isn't enough.
+This is the role's deep reference. Use it when the persona's summary isn't enough.
 
 Search-friendly headings: "Capability reference", "Platform selection playbook", "Charter and code of conduct playbook", "Welcome flow playbook", "Moderation playbook", "Engagement programming playbook", "AMA run-of-show", "Ambassador program playbook", "UGC cultivation playbook", "Member journey playbook", "Community analytics playbook", "Common Room playbook", "Sentiment monitoring playbook", "Feedback loop playbook", "Gated community playbook", "Web3 community playbook", "Community ROI 5-dim model", "Community-led PLG playbook", "Library and KB curation playbook", "Bevy chapter playbook", "Discourse forum playbook", "Streaming community playbook", "Newsletter community hybrid playbook", "Beta program playbook", "Reddit AMA playbook", "Swag and recognition playbook", "AI-slop catch list — community edition", "Antipattern catalog", "Charter template", "Code of conduct template", "Moderation rule pack YAML", "Ambassador tier rubric", "UGC rights DB schema", "ROI deck template", "Reporting + dashboard patterns", "SOTA tool reference", "SOTA execution playbook".
 

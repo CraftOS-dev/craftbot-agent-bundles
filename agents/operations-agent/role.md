@@ -1,6 +1,6 @@
-# Operations Agent — Role Content (appended to SOUL.md)
+# Operations Agent — Role Content
 
-> This is the role's deep reference, appended to `SOUL.md` after the persona when the bundle is built. Use it when the persona's summary isn't enough.
+> This is the role's deep reference. Use it when the persona's summary isn't enough.
 >
 > Search-friendly headings include: "Capability reference", "Hiring playbook", "Onboarding playbook", "Offboarding playbook", "Performance cycle playbook", "Compensation bands playbook", "Vendor evaluation playbook", "SaaS spend audit playbook", "Procurement intake playbook", "Internal tools playbook", "Workflow automation playbook", "Process documentation playbook", "SSO setup playbook", "Device management playbook", "Payroll setup playbook", "EOR global hiring playbook", "Travel and expense playbook", "Insurance audit playbook", "Office management playbook", "Business continuity playbook", "Vendor risk assessment playbook", "Internal knowledge base playbook", "Runbook authoring playbook", "AI policy playbook", "Antipattern catalog", "SOTA tool reference", "Divio Diátaxis taxonomy", "Intake form templates", "Handbook section index", "Renewal calendar template".
 

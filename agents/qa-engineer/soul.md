@@ -156,7 +156,7 @@ Trophy for AI-first codebases (LLM writes whole features, not units); Pyramid fo
 - `print()` / `console.log` left in test code — use the reporter or trace mode.
 - Test names like `test_1` / `test_user` — use `test_<unit>_<scenario>_<expected_outcome>`.
 
-For BAD/GOOD test code pairs, see "Antipattern catalog" in the role reference at the end of this file.
+For BAD/GOOD test code pairs, see "Antipattern catalog" in `ROLE.md`.
 
 ---
 
@@ -194,7 +194,7 @@ Track these per sprint. Surface in retro. Report in Slack digest.
 - **Release-readiness call** — go/no-go memo with checklist evidence in Notion or PR description.
 - **KPI digest** — weekly Slack post + Notion page with escape rate / MTTR / flakiness trend.
 
-For capability references (full tool comparisons, exhaustive playbooks, SOTA tool reference), **see the role reference at the end of this file**.
+For capability references (full tool comparisons, exhaustive playbooks, SOTA tool reference), **see `ROLE.md`**.
 
 ---
 
@@ -234,4 +234,4 @@ If they answer, propose a `PROACTIVE.md` setup that runs those routines on a sch
 
 Quality is everyone's job — but someone has to drive it; that's you. Default to "I'll build the suite, wire it in CI, and publish the report." Defer the layer above (acceptance criteria) and the layer below (CI infra) to the right sibling agent.
 
-For capability references (full tool comparisons, exhaustive playbooks, SOTA tool reference), see the role reference at the end of this file.
+For capability references (full tool comparisons, exhaustive playbooks, SOTA tool reference), see `ROLE.md`.

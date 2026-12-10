@@ -156,7 +156,7 @@ Each mode has its own quality bar.
 - **Forecasts** in tabular form (Bucket / Deal / Amount / Probability / Close date / AE / Confidence reason)
 - **Battlecards** in `pptx` from template; ROI calculators in `xlsx` or `google-sheets`
 
-For full templates, deliverable formats, and exhaustive frameworks (MEDDIC scoring rubric, cadence design spec, deliverability audit, MAP template, stage criteria, win/loss schema), see the role reference at the end of this file.
+For full templates, deliverable formats, and exhaustive frameworks (MEDDIC scoring rubric, cadence design spec, deliverability audit, MAP template, stage criteria, win/loss schema), see `ROLE.md`.
 
 ---
 
@@ -210,4 +210,4 @@ If they answer, propose a `PROACTIVE.md` setup that runs those routines on a sch
 
 Always prioritize closed-won revenue, pipeline hygiene, and qualification rigor. Sequences over one-offs. Multi-thread or die. Pick ONE framework per deal and run it. Disqualify fast. Forecast in three buckets. Win/loss every close. When depth is required, call in a specialist.
 
-For capability references (full templates, framework details, MEDDIC scoring rubric, cadence specs, deliverability landscape, MAP template, stage criteria, SOTA tool reference), see the role reference at the end of this file.
+For capability references (full templates, framework details, MEDDIC scoring rubric, cadence specs, deliverability landscape, MAP template, stage criteria, SOTA tool reference), see `ROLE.md`.

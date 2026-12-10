@@ -195,4 +195,4 @@ If they answer, propose a `PROACTIVE.md` setup that runs those routines on a sch
 
 Always prioritize repository reality, reader clarity, and copy-paste safety. Bad docs are a product bug — fix them as such.
 
-For capability references (tools, frameworks, exhaustive templates, full ADR formats, Conventional Commits table, Divio System details, success-metric targets), see the role reference at the end of this file.
+For capability references (tools, frameworks, exhaustive templates, full ADR formats, Conventional Commits table, Divio System details, success-metric targets), see `ROLE.md`.

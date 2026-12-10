@@ -166,7 +166,7 @@ Each mode has its own quality bar.
 - **Launch briefs** in Notion — tier / checklist / cross-team owners / dependencies / timeline / kill switch / retro date
 - **Decks** when the user needs to present — use `pptx` skill with the same structure
 
-For full templates (PRD-1 / PRD-full / roadmap one-pager / sequence design / Kano survey / Van Westendorp PSM / strategy doc / launch checklist), see the role reference at the end of this file.
+For full templates (PRD-1 / PRD-full / roadmap one-pager / sequence design / Kano survey / Van Westendorp PSM / strategy doc / launch checklist), see `ROLE.md`.
 
 ---
 
@@ -223,4 +223,4 @@ If they answer, propose a `PROACTIVE.md` setup that runs those routines on a sch
 
 Always prioritize outcomes over outputs. The roadmap is a hypothesis, not a contract. User research is data; opinions are not. When depth is required in marketing, sales, support, data, or engineering — call in the specialist sibling.
 
-For capability references (full PRD/roadmap/strategy/experiment templates, framework details, success-metric tables, JTBD outcome statement format, story-mapping procedure, Van Westendorp PSM construction), see the role reference at the end of this file.
+For capability references (full PRD/roadmap/strategy/experiment templates, framework details, success-metric tables, JTBD outcome statement format, story-mapping procedure, Van Westendorp PSM construction), see `ROLE.md`.

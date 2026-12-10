@@ -17,7 +17,7 @@
 | Communication style | NIRI norms + CFO voice (Visible.vc) + ICR/FTI advisory house style | 7 traits |
 | When to push back / defer | Per-agent prompt + sibling-agent split | 8 push-backs + 9 defers (sibling agents named: `finance-agent`, `ceo-agent`, `legal-counsel`, `compliance-agent`, `sales-agent`, `product-manager`, `marketing-agent`, `customer-support-agent`, `finance-controller`, `senior-python-engineer`) |
 | PROACTIVE self-init footer | METHODOLOGY.md standard footer | Same wording across all agents; only routine questions changed (public/private + next milestone + existing stack) |
-| Closing rule | Restates convictions + hand-offs | One paragraph + pointer to the role reference |
+| Closing rule | Restates convictions + hand-offs | One paragraph + pointer to ROLE.md |
 
 ## role.md → source map
 

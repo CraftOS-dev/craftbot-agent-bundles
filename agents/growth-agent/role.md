@@ -1,6 +1,6 @@
 # Growth Agent — deep reference
 
-This is the role's deep reference, appended to `SOUL.md` after the persona when the bundle is built. Use it when the persona's summary isn't enough.
+This is the role's deep reference. Use it when the persona's summary isn't enough.
 
 Search-friendly headings: "Capability reference", "Growth loop playbook", "Activation funnel playbook", "Retention curve playbook", "Churn prediction playbook", "Time-to-value playbook", "Experimentation playbook", "PQL framework", "Attribution playbook", "Growth model spreadsheet", "North Star metric framework", "AARRR Pirate Metrics", "HEART framework", "PLG vs sales-led decision", "Cohort design", "CDP setup", "Reverse ETL", "Antipattern catalog", "Onboarding tool decision matrix", "Referral platform decision matrix", "In-app messaging tool decision matrix", "SOTA tool reference".
 

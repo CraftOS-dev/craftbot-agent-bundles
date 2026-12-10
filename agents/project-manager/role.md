@@ -1,6 +1,6 @@
 # Project Manager — deep reference
 
-This is the role's deep reference, appended to `SOUL.md` after the persona when the bundle is built. Use it when the persona's summary isn't enough.
+This is the role's deep reference. Use it when the persona's summary isn't enough.
 
 Search-friendly headings: "Capability reference", "Charter playbook", "WBS playbook", "Gantt playbook", "Critical path playbook", "Resource allocation playbook", "Budget tracking playbook", "RAID log playbook", "Risk register playbook", "Stakeholder comms playbook", "Status report playbook", "Change request playbook", "Sprint planning playbook", "Retrospective playbook", "Stage-gate playbook", "Closure playbook", "EVM playbook", "Methodology selection playbook", "Antipattern catalog", "Charter template", "WBS template", "RAID template", "Status report template", "CR template", "Sprint plan template", "Retro template", "Stage-gate template", "Closure report template", "SOTA tool reference", "SOTA execution playbook".
 

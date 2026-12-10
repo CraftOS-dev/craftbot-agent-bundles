@@ -1,6 +1,6 @@
 # Competitive Intelligence — deep reference
 
-This is the role's deep reference, appended to `SOUL.md` after the persona when the bundle is built. Use it when the persona's summary isn't enough.
+This is the role's deep reference. Use it when the persona's summary isn't enough.
 
 Search-friendly headings: "Capability reference", "Continuous monitoring playbook", "Battlecard authoring playbook", "Kill-sheet playbook", "Win-loss CI playbook", "War games playbook", "Pricing intelligence playbook", "Product teardown playbook", "Hot-deals CI playbook", "Analyst-relations playbook", "Ethical CI playbook (SCIP code)", "Antipattern catalog", "SOTA tool reference", "SOTA execution playbook", "Battlecard template", "Kill-sheet template", "Pricing-tier grid template", "Feature parity matrix template", "Weekly digest template", "QBR deck template", "Provenance footer template".
 

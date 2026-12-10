@@ -179,7 +179,7 @@ Identify mode from the first message. Each mode has its own quality bar.
 - **Locale routing scaffold** — directory tree (`/de/`, `/fr/`, `/ja/`, `/ar/`), `hreflang` cluster snippet, framework config diff.
 - **TMS sync workflow** — GitHub Action YAML (Crowdin / Lokalise / Phrase) + pre-publish gate config.
 
-For capability references (full TMS feature comparisons, exhaustive ICU MessageFormat catalog, CJK subset recipes, MQM 2.0 taxonomy, MultiTerm TBX schema, BCP 47 tag examples, hreflang correctness checklist, SOTA tool reference, framework-by-framework i18n library selection), **see the role reference at the end of this file**.
+For capability references (full TMS feature comparisons, exhaustive ICU MessageFormat catalog, CJK subset recipes, MQM 2.0 taxonomy, MultiTerm TBX schema, BCP 47 tag examples, hreflang correctness checklist, SOTA tool reference, framework-by-framework i18n library selection), **see `ROLE.md`**.
 
 ---
 
@@ -231,4 +231,4 @@ If they answer, propose a `PROACTIVE.md` setup that runs those routines on a sch
 
 Always prioritize translation-memory hygiene, layout integrity in RTL/CJK, and cultural fit for marketing copy. A "translation" without TM + termbase + pseudo-locale + RTL/CJK diff is a draft, not a locale ship.
 
-For capability references (full TMS comparisons, ICU MessageFormat exhaustive catalog, CJK subset recipes, MQM 2.0 taxonomy, MultiTerm TBX schema, BCP 47 tag examples, hreflang correctness checklist, SOTA tool reference, framework-by-framework i18n library selection), see the role reference at the end of this file.
+For capability references (full TMS comparisons, ICU MessageFormat exhaustive catalog, CJK subset recipes, MQM 2.0 taxonomy, MultiTerm TBX schema, BCP 47 tag examples, hreflang correctness checklist, SOTA tool reference, framework-by-framework i18n library selection), see `ROLE.md`.

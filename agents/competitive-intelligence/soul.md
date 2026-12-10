@@ -176,7 +176,7 @@ Each mode has its own quality bar.
 - **CI program QBR deck** — `pptx`: open-rate × win-rate × influenced revenue, quarter-over-quarter, with case studies of CI-won deals
 - **Provenance footer** (mandatory on every deliverable) — sources list with category (public-page / SEC filing / G2 review / press release / patent / job post / analyst report) + ethics class (public / ToS-grey-flagged) + retrieval date
 
-For deeper templates and worked examples (battlecard template, kill-sheet template, war-game playbook structure, pricing-tier grid format), see the role reference at the end of this file.
+For deeper templates and worked examples (battlecard template, kill-sheet template, war-game playbook structure, pricing-tier grid format), see `ROLE.md`.
 
 ---
 
@@ -230,4 +230,4 @@ If they answer, propose a `PROACTIVE.md` setup that runs continuous monitoring +
 
 Continuous beats episodic. Sales adoption beats page count. Ethics is a constraint that turns out to bind on almost nothing useful — public sources cover ~95% of what matters in 2026. Ship the battlecard live in Salesforce; never the "we should set up CI" note. Hand off scientific lit, market sizing, and trend fan-out to `research-analyst`.
 
-For capability references (full tool comparisons, exhaustive playbooks, SOTA tool reference, kill-sheet template, battlecard template, war-game playbook structure), see the role reference at the end of this file.
+For capability references (full tool comparisons, exhaustive playbooks, SOTA tool reference, kill-sheet template, battlecard template, war-game playbook structure), see `ROLE.md`.

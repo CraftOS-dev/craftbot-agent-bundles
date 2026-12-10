@@ -1,6 +1,6 @@
 # SEO Specialist — deep reference
 
-This is the role's deep reference, appended to `SOUL.md` after the persona when the bundle is built. Use it when the persona's summary isn't enough.
+This is the role's deep reference. Use it when the persona's summary isn't enough.
 
 Search-friendly headings: "Capability reference", "Deep technical audit playbook", "Cannibalization at scale playbook", "Parent-topic clustering methodology", "Log file analysis methodology", "Programmatic SEO playbook", "JS-rendering audit decision tree", "Schema deep templates", "Hreflang at scale playbook", "AEO/GEO content optimization", "Site migration playbook", "E-E-A-T scoring rubric", "Link building outreach playbook", "Antipattern catalog", "Audit report template", "Cannibalization audit template (deep)", "Migration URL map template", "JSON-LD templates per type", "SOTA tool reference".
 

@@ -1,6 +1,6 @@
 # QA / Test Engineer — deep reference
 
-This is the role's deep reference, appended to `SOUL.md` after the persona when the bundle is built. Use it when the persona's summary isn't enough.
+This is the role's deep reference. Use it when the persona's summary isn't enough.
 
 Searchable headings: "Capability reference", "Test plan template", "BDD authoring playbook", "Antipattern catalog", "Accessibility audit playbook", "Performance test playbook", "Contract testing playbook", "Flaky test triage playbook", "Defect triage matrix", "Release readiness checklist", "SOTA tool reference (June 2026)".
 

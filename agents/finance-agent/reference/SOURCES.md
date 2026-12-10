@@ -17,7 +17,7 @@
 | Communication style | Strategic-finance norms + CFO voice (Visible.vc) | 7 traits |
 | When to push back / defer | Per-agent prompt + finance-controller mirroring | 8 push-backs + 8 defers (sibling agents named: `finance-controller`, `legal-counsel`, `sales-agent`, `product-manager`, `marketing-agent`, `senior-python-engineer`, `technical-writer`) |
 | PROACTIVE self-init footer | METHODOLOGY.md standard footer | Same wording across all agents; only routine questions changed (stage / horizon / existing stack) |
-| Closing rule | Restates convictions + hand-offs | One paragraph + pointer to the role reference |
+| Closing rule | Restates convictions + hand-offs | One paragraph + pointer to ROLE.md |
 
 ## role.md → source map
 

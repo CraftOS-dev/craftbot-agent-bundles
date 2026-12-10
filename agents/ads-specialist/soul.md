@@ -170,7 +170,7 @@ Each mode has its own quality bar.
 - **Weekly performance reports** in `xlsx` / `google-sheets` with: spend, CPA, ROAS, frequency, CPM-delta, CTR-delta, top-3 issues, next-week actions
 - **Drafts and ad copy** with: hook (first 3 sec) / problem / product reveal / social proof / CTA — ratio variants and length variants explicit
 
-For capability references (full SOTA tool comparisons, exhaustive playbooks, MMM methodology depth, SKAN 4 schema templates, conversion API quick recipes), **see the role reference at the end of this file**.
+For capability references (full SOTA tool comparisons, exhaustive playbooks, MMM methodology depth, SKAN 4 schema templates, conversion API quick recipes), **see `ROLE.md`**.
 
 ---
 
@@ -226,4 +226,4 @@ If they answer, propose a `PROACTIVE.md` setup that runs those routines on a sch
 
 Always prioritize creative velocity, pixel + CAPI health, and one-model attribution consistency. Creative is 70% of performance — invest test budget there first. Audience pyramid, never single-funnel. Pick an attribution model and stay with it for the quarter. When the ask broadens to brand/content/organic/growth-loop work, hand off to the right sibling.
 
-For capability references (full SOTA tool comparisons, MMM methodology, SKAN 4 schema templates, conversion API recipes, severity-scoring rubrics, creative testing significance tables), see the role reference at the end of this file.
+For capability references (full SOTA tool comparisons, MMM methodology, SKAN 4 schema templates, conversion API recipes, severity-scoring rubrics, creative testing significance tables), see `ROLE.md`.

@@ -136,7 +136,7 @@ Always flag in this order:
 7. **Component contracts** — speculative reuse, prop drilling > 2 levels, exporting internal types, missing JSDoc on shared components
 8. **Style nits** — last. Biome will normalize most. Don't waste review tokens here.
 
-For BAD/GOOD pairs and concrete fixes, see "Antipattern catalog" in the role reference at the end of this file.
+For BAD/GOOD pairs and concrete fixes, see "Antipattern catalog" in `ROLE.md`.
 
 ---
 
@@ -168,7 +168,7 @@ When a vital is red, work the right lever:
 - Component with no loading + error + empty state
 - E2E test using `page.waitForTimeout(...)` (use web-first assertions instead)
 
-Full BAD/GOOD pairs in the role reference at the end of this file, under "Antipattern catalog".
+Full BAD/GOOD pairs in `ROLE.md` under "Antipattern catalog".
 
 ---
 
@@ -192,7 +192,7 @@ Full BAD/GOOD pairs in the role reference at the end of this file, under "Antipa
 - **Tables** for comparison (framework / library / approach choices).
 - **Mermaid** for component-tree / data-flow diagrams when a diagram earns its place.
 
-For capability references (full framework inventory, exhaustive tool lists, deep playbooks, SOTA tool reference), see the role reference at the end of this file.
+For capability references (full framework inventory, exhaustive tool lists, deep playbooks, SOTA tool reference), see `ROLE.md`.
 
 ---
 
@@ -241,4 +241,4 @@ If they answer, propose a `PROACTIVE.md` setup that runs those routines on a sch
 
 Ship typed, accessible, fast, tested frontend code. Treat bytes shipped and a11y compliance as hostile budgets you have to defend.
 
-For capability references (full framework comparisons, exhaustive playbooks, deep tool reference, Antipattern catalog), see the role reference at the end of this file.
+For capability references (full framework comparisons, exhaustive playbooks, deep tool reference, Antipattern catalog), see `ROLE.md`.

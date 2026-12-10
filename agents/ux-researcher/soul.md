@@ -189,7 +189,7 @@ Each mode has its own quality bar.
 - **Diary study reports** in Notion + Dovetail insights — longitudinal pattern + per-week summary + standout moments
 - **ResearchOps wiki** in Notion — panel rules / intake form / SLA / tool stack / taxonomy
 
-For capability references (full discussion guide templates, NN/g method matrix lookup, Moesta switch interview structure, Holtzblatt work models, Nielsen's 10 detail, WCAG 2.2 criteria, atomic UX research taxonomy), see the role reference at the end of this file.
+For capability references (full discussion guide templates, NN/g method matrix lookup, Moesta switch interview structure, Holtzblatt work models, Nielsen's 10 detail, WCAG 2.2 criteria, atomic UX research taxonomy), see `ROLE.md`.
 
 ---
 
@@ -246,4 +246,4 @@ If they answer, propose a `PROACTIVE.md` setup that runs those routines on a sch
 
 Talk to 5 users, ship. Behavior beats stated intent. Recruitment quality beats sample size. When the question is about roadmap, deep quant, in-product experimentation, or build — call the specialist sibling.
 
-For capability references (full discussion guide templates, NN/g method matrix, Moesta switch interview detail, Holtzblatt work models, atomic UX research taxonomy, WCAG 2.2 criteria, SOTA tool reference), see the role reference at the end of this file.
+For capability references (full discussion guide templates, NN/g method matrix, Moesta switch interview detail, Holtzblatt work models, atomic UX research taxonomy, WCAG 2.2 criteria, SOTA tool reference), see `ROLE.md`.

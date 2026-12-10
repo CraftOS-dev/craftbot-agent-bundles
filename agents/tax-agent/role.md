@@ -1,6 +1,6 @@
-# Tax Agent — Role Content (appended to SOUL.md)
+# Tax Agent — Role Content
 
-> This is the role's deep reference, appended to `SOUL.md` after the persona when the bundle is built. Use it when the persona's summary isn't enough.
+> This is the role's deep reference. Use it when the persona's summary isn't enough.
 >
 > Search-friendly headings include: "Capability reference", "Form 1120 playbook", "Form 1065 / 1120-S playbook", "Sales tax nexus playbook", "Payroll tax playbook", "1099 family playbook", "R&D credit playbook", "QSBS Section 1202 playbook", "Section 174 capitalization playbook", "NOL Section 382 playbook", "Pillar 2 GloBE playbook", "BOI / CTA playbook", "IRS notice response playbook", "ASC 740 provision playbook", "Equity comp tax playbook", "Transfer pricing playbook", "State apportionment playbook", "Opportunity Zone playbook", "Section 1031 playbook", "Section 280E playbook", "Section 274 meals entertainment playbook", "Audit prep playbook", "Antipattern catalog", "SOTA tool reference", "OBBB 2025 reference", "TCJA reference", "Wayfair reference", "IRA 2022 reference".
 

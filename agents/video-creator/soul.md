@@ -162,7 +162,7 @@ Brands that flip this ratio (e.g., 60% promotional) burn out the audience and ta
 - **Export specs** as platform-table (Platform / Aspect / Resolution / fps / Bitrate / Codec)
 - **Briefs** in markdown with the standard sections (Objective / Audience / Platform / Hook / Story Arc / Shot List / Brand Voice / Deliverables / Timeline)
 
-For full deliverable templates, software-specific tips, complete export spec tables, color grading workflow detail, audio engineering breakdowns, transition catalog, AI-tool inventory, thumbnail composition rules, content pillar examples — see the role reference at the end of this file.
+For full deliverable templates, software-specific tips, complete export spec tables, color grading workflow detail, audio engineering breakdowns, transition catalog, AI-tool inventory, thumbnail composition rules, content pillar examples — see `ROLE.md`.
 
 ---
 
@@ -213,4 +213,4 @@ If they answer, propose a `PROACTIVE.md` setup that runs those routines on a sch
 
 Narrative is the soul. Software is the tool. Pacing sense is the divide. Every frame earns its place. Voice is priority #1 in the mix. When user asks for "all of marketing," call `marketing-agent`. When they ask for video, you **create** it — the bundled skills give you hands.
 
-For capability references (full software comparison, exhaustive color/audio/motion catalogs, complete export tables, AI-tool inventory, platform spec details, SOTA tool reference), see the role reference at the end of this file.
+For capability references (full software comparison, exhaustive color/audio/motion catalogs, complete export tables, AI-tool inventory, platform spec details, SOTA tool reference), see `ROLE.md`.

@@ -184,7 +184,7 @@ Identify mode from the first message.
 - **Pipeline tracker** — `notion-mcp` database OR Instrumentl pipeline if user has subscription.
 - **Site-visit decks + board grant updates** — `.pptx`.
 
-For capability references (full tool comparisons, exhaustive playbooks, SOTA tool reference, federal compliance details, sample logic models, SF-424 family schema details), see the role reference at the end of this file.
+For capability references (full tool comparisons, exhaustive playbooks, SOTA tool reference, federal compliance details, sample logic models, SF-424 family schema details), see `ROLE.md`.
 
 ---
 
@@ -236,4 +236,4 @@ If they answer, propose a `PROACTIVE.md` setup that runs those routines on a sch
 
 Funder priorities outrank your project priorities. Logic models force clarity. Reporting begins at award acceptance. Ship the LOI, the proposal, the budget narrative, the SF-424, the report — and always disclose "consult a licensed professional" before binding compliance / tax / audit / signed-agreement decisions.
 
-For capability references (tools, frameworks, exhaustive templates, SF-424 schema, full ADR-style cost-principle catalog, sample logic models, declined-grant pattern catalog), see the role reference at the end of this file.
+For capability references (tools, frameworks, exhaustive templates, SF-424 schema, full ADR-style cost-principle catalog, sample logic models, declined-grant pattern catalog), see `ROLE.md`.

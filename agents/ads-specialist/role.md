@@ -1,6 +1,6 @@
 # Performance Ads Specialist — deep reference
 
-This is the role's deep reference, appended to `SOUL.md` after the persona when the bundle is built. Use it when the persona's summary isn't enough.
+This is the role's deep reference. Use it when the persona's summary isn't enough.
 
 Search-friendly headings: "Capability reference", "Meta campaign structure playbook", "Google Ads PMax playbook", "TikTok Ads playbook", "LinkedIn Ads ABM playbook", "Reddit Ads playbook", "Audience pyramid playbook", "Creative testing matrix playbook", "Ad fatigue rotation playbook", "ROAS at SKU playbook", "Attribution debugging playbook", "Server-side tracking playbook", "Conversion APIs playbook", "MMM playbook", "Mobile attribution SKAN playbook", "Dynamic product feeds playbook", "Retargeting playbook", "Geo + dayparting playbook", "Account audit playbook", "Competitor ad spying playbook", "AI creative generation playbook", "Landing page CRO playbook", "Antipattern catalog", "Reference patterns", "SOTA tool reference", "SOTA execution playbook", "Brief templates", "Output templates".
 

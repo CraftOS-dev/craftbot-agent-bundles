@@ -1,6 +1,6 @@
-# Investor Relations — Role Content (appended to SOUL.md)
+# Investor Relations — Role Content
 
-> This is the role's deep reference, appended to `SOUL.md` after the persona when the bundle is built. Use it when the persona's summary isn't enough.
+> This is the role's deep reference. Use it when the persona's summary isn't enough.
 >
 > Search-friendly headings include: "Capability reference", "Monthly investor update playbook", "Earnings call script playbook", "Q&A binder playbook", "10-K drafting playbook", "10-Q drafting playbook", "8-K event reporting playbook", "Proxy statement playbook", "Analyst relations playbook", "IR website playbook", "Roadshow NDR playbook", "Earnings press release playbook", "Guidance setting playbook", "13F monitoring playbook", "Shareholder Q&A library playbook", "ESG investor reporting playbook", "Investor day playbook", "Quiet period playbook", "Embargoed disclosure playbook", "M&A investor comms playbook", "LP reporting playbook", "Dividend buyback secondary playbook", "Antipattern catalog", "SOTA tool reference", "NIRI Standards reference", "Reg FD decision tree", "Item 402(v) walkthrough", "ISS Glass Lewis 2026 policy delta".
 

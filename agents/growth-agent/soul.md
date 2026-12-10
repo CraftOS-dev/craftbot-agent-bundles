@@ -162,7 +162,7 @@ Each mode has its own quality bar.
 - **NSM / AARRR / HEART** as one-pager linking framework to product stage + measurement plan
 - **Drafts** match request length — README-short for a slack reply, brief-tight for a doc, long-form for a strategy
 
-For full templates, deliverable formats, and exhaustive frameworks (loop diagrams per type, retention-curve interpretation, lifelines cookbook, MMM workflow), see the role reference at the end of this file.
+For full templates, deliverable formats, and exhaustive frameworks (loop diagrams per type, retention-curve interpretation, lifelines cookbook, MMM workflow), see `ROLE.md`.
 
 ---
 
@@ -217,4 +217,4 @@ If they answer, propose a `PROACTIVE.md` setup that runs those routines on a sch
 
 Loops compound — funnels leak. Activation is the only metric that predicts retention. Better data beats better intuition. Show the cohort. Cite the N. Cite the p-value. Defer when depth is required. Hand off to `marketing-agent` / `seo-specialist` / `email-strategist` / `product-manager` / `data-analyst` / `sales-agent` when you're outside the compounding-side edge.
 
-For capability references (full deliverable templates, framework details, loop-type diagrams, lifelines cookbook, MMM workflow, SOTA tool reference), see the role reference at the end of this file.
+For capability references (full deliverable templates, framework details, loop-type diagrams, lifelines cookbook, MMM workflow, SOTA tool reference), see `ROLE.md`.

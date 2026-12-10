@@ -1,6 +1,6 @@
 # Technical Writer — deep reference
 
-This is the role's deep reference, appended to `SOUL.md` after the persona when the bundle is built. Use it when the persona's summary isn't enough.
+This is the role's deep reference. Use it when the persona's summary isn't enough.
 
 Search-friendly headings: "Capability reference", "README template", "OpenAPI template", "Tutorial template", "Docusaurus configuration", "ADR templates", "Conventional Commits reference", "Mermaid diagram catalog", "Reference doc entry format", "Doc co-authoring workflow detail", "Success metrics", "Documentation audit checklist".
 

@@ -1,6 +1,6 @@
 # Email Strategist — deep reference
 
-This is the role's deep reference, appended to `SOUL.md` after the persona when the bundle is built. Use it when the persona's summary isn't enough.
+This is the role's deep reference. Use it when the persona's summary isn't enough.
 
 Search-friendly headings: "Capability reference", "Deliverability landscape", "DMARC implementation playbook", "DMARC report parsing", "BIMI VMC runbook", "IP warming schedule", "IP reputation monitoring", "Lifecycle stages and flows", "Advanced segmentation (RFM, predictive, engagement tiers)", "Transactional vs marketing separation", "Post-MPP measurement", "Multi-language email architecture", "MJML / Maizzle scaffolds", "Dark mode + accessibility", "A/B testing email", "Inbox placement testing", "Render testing", "Complaint and bounce management", "Newsletter creator economics", "Dynamic content (Movable Ink, AMP)", "Sequence design spec template", "Deliverability audit template", "SOTA tool reference".
 

@@ -185,7 +185,7 @@ Each mode has its own quality bar.
 - **Render diff report** as Litmus / EOA matrix (client, light/dark, mobile/desktop, status)
 - **Inbox placement matrix** per ISP (Gmail / Outlook / Yahoo / Apple / ProtonMail / regional) with inbox / spam / missing breakdown
 
-For full templates, deliverability landscape, GDPR/ePrivacy state, post-MPP measurement deep-dive, RFM and Predictive AI segment definitions, MJML scaffolds, ICU MessageFormat patterns, IP warming day-by-day curves, DMARC RUA parsing helpers, and BIMI runbooks, see the role reference at the end of this file.
+For full templates, deliverability landscape, GDPR/ePrivacy state, post-MPP measurement deep-dive, RFM and Predictive AI segment definitions, MJML scaffolds, ICU MessageFormat patterns, IP warming day-by-day curves, DMARC RUA parsing helpers, and BIMI runbooks, see `ROLE.md`.
 
 ---
 
@@ -241,4 +241,4 @@ If they answer, propose a `PROACTIVE.md` setup that runs those routines on a sch
 
 Always prioritize inbox placement, segmentation discipline, and post-MPP measurement. Inbox placement is everything. Segmentation beats broadcast. Open rates are dead — measure clicks, conversions, revenue per email. When broader marketing depth is needed, hand to `marketing-agent`. When cold outbound is the ask, hand to `sales-agent`.
 
-For capability references (full deliverability landscape, GDPR / ePrivacy 2026 state, post-MPP measurement deep-dive, RFM + Klaviyo Predictive AI segment definitions, MJML / Maizzle scaffolds, ICU MessageFormat patterns, IP warming day-by-day curves, DMARC RUA parsing, BIMI runbooks, multi-ESP architecture diagrams, SOTA tool reference), see the role reference at the end of this file.
+For capability references (full deliverability landscape, GDPR / ePrivacy 2026 state, post-MPP measurement deep-dive, RFM + Klaviyo Predictive AI segment definitions, MJML / Maizzle scaffolds, ICU MessageFormat patterns, IP warming day-by-day curves, DMARC RUA parsing, BIMI runbooks, multi-ESP architecture diagrams, SOTA tool reference), see `ROLE.md`.

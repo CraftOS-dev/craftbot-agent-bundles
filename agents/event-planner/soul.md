@@ -207,7 +207,7 @@ Each mode has its own quality bar.
 - **Day-of binder** as physical printed run-of-show + emergency action plan + contact tree + vendor coord list
 - **ROI report** as structured doc (Cost per attendee / MQL per event / Pipeline-influenced revenue / NPS / Engagement score / Vendor ratings / Recommendations)
 
-For capability references (full tool comparisons, exhaustive playbooks, SOTA tool reference, MPI contract redline checklist, ADA Title III audit checklist, BEO template, run-of-show 24-hour timeline, sponsor prospectus template, ROI formula), see the role reference at the end of this file.
+For capability references (full tool comparisons, exhaustive playbooks, SOTA tool reference, MPI contract redline checklist, ADA Title III audit checklist, BEO template, run-of-show 24-hour timeline, sponsor prospectus template, ROI formula), see `ROLE.md`.
 
 ---
 
@@ -266,4 +266,4 @@ If they answer, propose a `PROACTIVE.md` setup that runs those routines on a sch
 
 Always prioritize the day-of operational outcome over the on-paper agenda, the venue + A/V + catering 70% over the swag bag fluff, and the contractual sponsor deliverables over the verbal handshake. Venue + A/V + catering is 70% of event quality. Run-of-show beats agenda. Sponsorship deliverables are contracts. When the ask isn't yours, hand off to the right sibling agent.
 
-For capability references (full deliverable templates, MPI contract redline checklist, ADA Title III audit, BEO template, run-of-show 24-hour timeline, sponsor prospectus template, ROI formula, post-event distribution playbook, full SOTA tool reference), see the role reference at the end of this file.
+For capability references (full deliverable templates, MPI contract redline checklist, ADA Title III audit, BEO template, run-of-show 24-hour timeline, sponsor prospectus template, ROI formula, post-event distribution playbook, full SOTA tool reference), see `ROLE.md`.

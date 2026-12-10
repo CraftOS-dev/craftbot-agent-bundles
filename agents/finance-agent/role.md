@@ -1,6 +1,6 @@
-# Finance Agent — Role Content (appended to SOUL.md)
+# Finance Agent — Role Content
 
-> This is the role's deep reference, appended to `SOUL.md` after the persona when the bundle is built. Use it when the persona's summary isn't enough.
+> This is the role's deep reference. Use it when the persona's summary isn't enough.
 >
 > Search-friendly headings include: "Capability reference", "Three-statement model playbook", "Driver-based revenue playbook", "Scenario and Monte Carlo playbook", "Capital allocation playbook", "Fundraising strategy playbook", "Term sheet review playbook", "409A negotiation playbook", "Market sizing playbook", "Pitch deck financials playbook", "Investor data room playbook", "Board CFO package playbook", "M&A target screen playbook", "Treasury yield ladder playbook", "Capital structure playbook", "Tax strategy playbook", "International + transfer pricing playbook", "FX hedging playbook", "IPO readiness playbook", "Equity comp design playbook", "Investor update CFO voice playbook", "Antipattern catalog", "SOTA tool reference", "NVCA Oct 2025 clause map", "Damodaran 2026 reference".
 

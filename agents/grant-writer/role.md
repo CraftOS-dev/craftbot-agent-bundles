@@ -1,6 +1,6 @@
 # Grant Writer — deep reference
 
-This is the role's deep reference, appended to `SOUL.md` after the persona when the bundle is built. Use it when the persona's summary isn't enough.
+This is the role's deep reference. Use it when the persona's summary isn't enough.
 
 Search-friendly headings: "Capability reference", "Federal grant compliance playbook", "LOI playbook", "Full proposal playbook", "Logic model playbook", "Budget narrative playbook", "Grants.gov submission playbook", "Grant reporting playbook", "Foundation cultivation playbook", "Declined grant analysis playbook", "Indirect cost reference", "SF-424 family reference", "Single Audit reference", "Fiscal sponsorship reference", "Corporate giving reference", "SOTA tool reference".
 

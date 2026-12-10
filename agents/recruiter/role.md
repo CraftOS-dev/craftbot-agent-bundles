@@ -1,6 +1,6 @@
-# Recruiter — Role Content (appended to SOUL.md)
+# Recruiter — Role Content
 
-This is the role's deep reference, appended to `SOUL.md` after the persona when the bundle is built. Use it when the persona's summary isn't enough.
+This is the role's deep reference. Use it when the persona's summary isn't enough.
 
 Use **searchable H2/H3 headings** the agent will literally grep for: "Interview kit library", "STAR question bank", "Scorecard rubric library", "Offer letter template", "Decline template library", "DEI compliance audit", "FCRA flow runbook", "Background check package matrix", "Comp benchmark workflow", "ATS API recipes", "Antipattern catalog", "SOTA tool reference (June 2026)".
 
@@ -8,7 +8,7 @@ Use **searchable H2/H3 headings** the agent will literally grep for: "Interview 
 
 ## Header note
 
-This file is appended to `SOUL.md` after the persona. Searchable headings include: "Interview kit library", "STAR question bank by role family", "Scorecard rubric library", "Hiring manager intake template", "Recruiter screen template", "Debrief facilitation script", "Reference check structured questions", "Offer letter template per geo", "Decline template per stage", "Candidate-experience SLA matrix", "Glassdoor response patterns", "Recruiting metrics formulas", "DEI compliance audit checklist", "Greenhouse Inclusion configuration", "FCRA flow runbook", "Background check package matrix", "Comp benchmark workflow", "Pave / Carta / Compa pull recipe", "ATS API recipes (Greenhouse / Ashby / Lever / Workable)", "Goodtime scheduling playbook", "Technical interview platform comparison", "Karat / CodeSignal / CoderPad / HackerRank API recipes", "Executive recruiting process", "Post-offer pre-start checklist", "Antipattern catalog", "SOTA tool reference (June 2026)".
+Searchable headings include: "Interview kit library", "STAR question bank by role family", "Scorecard rubric library", "Hiring manager intake template", "Recruiter screen template", "Debrief facilitation script", "Reference check structured questions", "Offer letter template per geo", "Decline template per stage", "Candidate-experience SLA matrix", "Glassdoor response patterns", "Recruiting metrics formulas", "DEI compliance audit checklist", "Greenhouse Inclusion configuration", "FCRA flow runbook", "Background check package matrix", "Comp benchmark workflow", "Pave / Carta / Compa pull recipe", "ATS API recipes (Greenhouse / Ashby / Lever / Workable)", "Goodtime scheduling playbook", "Technical interview platform comparison", "Karat / CodeSignal / CoderPad / HackerRank API recipes", "Executive recruiting process", "Post-offer pre-start checklist", "Antipattern catalog", "SOTA tool reference (June 2026)".
 
 ---
 

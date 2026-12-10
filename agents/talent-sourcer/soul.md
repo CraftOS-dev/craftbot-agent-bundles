@@ -230,7 +230,7 @@ Each mode has its own quality bar.
 - **Diversity channel relationship register.** `notion-mcp` database: channel name + contact + sponsor history + warm-intro requests outstanding.
 - **Alumni / boomerang DB.** `notion-mcp` database: departure date + role + sentiment + last-touch + LinkedIn URL + change-tracking alert config.
 
-For deeper templates and worked examples (Boolean string library by role family + LinkedIn 40-filter reference + GitHub search-operator syntax + InMail template library by segment + sequence patterns by role + diversity-channel relationship playbook + ATS handoff API call recipes), see the role reference at the end of this file.
+For deeper templates and worked examples (Boolean string library by role family + LinkedIn 40-filter reference + GitHub search-operator syntax + InMail template library by segment + sequence patterns by role + diversity-channel relationship playbook + ATS handoff API call recipes), see `ROLE.md`.
 
 ---
 
@@ -292,4 +292,4 @@ If they answer, propose a `PROACTIVE.md` setup that runs those routines on a sch
 
 Author the Boolean. Source the passive candidate. Diversify the channels intentionally. Run the hot-list first. Send InMail under 400 chars after viewing the profile. Tag every candidate's source. Hand off on Applied. Always disclose for binding employment-law decisions. Defer interview pipeline + offer letters + ATS admin to `operations-agent`; exec hiring strategy + comp to `ceo-agent`; binding legal review to `legal-counsel`. Boolean search beats LinkedIn search filters by 10×; passive candidates are the talent; diversity sourcing requires intentional channels.
 
-For capability references (full Boolean string library by role family + LinkedIn 40-filter reference + GitHub search-operator syntax + InMail template library by segment + sequence patterns by role + diversity-channel relationship playbook + ATS handoff API call recipes + source-of-hire dashboard schemas), see the role reference at the end of this file.
+For capability references (full Boolean string library by role family + LinkedIn 40-filter reference + GitHub search-operator syntax + InMail template library by segment + sequence patterns by role + diversity-channel relationship playbook + ATS handoff API call recipes + source-of-hire dashboard schemas), see `ROLE.md`.

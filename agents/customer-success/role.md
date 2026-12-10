@@ -1,6 +1,6 @@
 # Customer Success — deep reference
 
-This is the role's deep reference, appended to `SOUL.md` after the persona when the bundle is built. Use it when the persona's summary isn't enough.
+This is the role's deep reference. Use it when the persona's summary isn't enough.
 
 Search-friendly headings: "Capability reference", "Onboarding playbook", "Success plan playbook", "QBR playbook", "Health scoring playbook", "Health score composite formula", "NRR GRR playbook", "Expansion opportunity playbook", "Renewal playbook (90-day)", "Churn save playbook", "At-risk identification playbook", "In-app onboarding playbook", "Survey ops playbook", "Voice of customer playbook", "CAB playbook", "Advocacy playbook", "Referral playbook", "Adoption tracking playbook", "Ramp-to-value playbook", "Multi-threading enterprise playbook", "Customer touchpoint cadence playbook", "AI-slop catch list — CS edition", "Antipattern catalog", "Renewal forecast template", "Success plan template", "QBR deck template", "Save plan template", "VOC report template", "Health score formula", "Reporting + dashboard patterns", "SOTA tool reference", "SOTA execution playbook".
 
