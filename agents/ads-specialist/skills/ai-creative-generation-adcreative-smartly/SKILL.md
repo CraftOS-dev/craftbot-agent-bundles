@@ -177,7 +177,9 @@ curl -sS --fail-with-body "https://api.magichour.ai/v1/estimate/video?tool=image
   -H "Authorization: Bearer $MAGICHOUR_API_KEY"
 ```
 
-Get approval for `estimated_credits` before spending credits. Use a 9:16 image you have permission to animate. Replace the example URL with a direct file URL ending in a supported extension such as `.jpg`, or the `file_path` from a Magic Hour upload. Submit [Image to Video](https://docs.magichour.ai/api-reference/video-projects/image-to-video) once and save the returned `id`.
+Get approval to spend `estimated_credits`. If [Auto Reload](https://docs.magichour.ai/billing/overview#auto-reload) could charge the saved payment method for a credit pack, confirm that purchase is separately authorized before submitting.
+
+Use a 9:16 image you have permission to animate. Replace the example URL with a direct file URL ending in a supported extension such as `.jpg`, or the `file_path` from a Magic Hour upload. Submit [Image to Video](https://docs.magichour.ai/api-reference/video-projects/image-to-video) once and save the returned `id`.
 
 ```bash
 curl -sS --fail-with-body "https://api.magichour.ai/v1/image-to-video" \
