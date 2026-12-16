@@ -31,7 +31,7 @@ AI-gen creative scales the matrix at 5-10x lower per-asset cost than human produ
 | **Smartly.io** | Enterprise cross-platform programmatic + auto-optimization | Custom ($50K+/yr) | REST + integrations |
 | **Bannerbear** | Templated programmatic image (bulk product carousels) | $49-$249/mo | REST + Zapier |
 | **Creatify** | AI video ads with avatars | $29-$99/mo | REST |
-| **Magic Hour** | AI video character animation | $19-$249/mo | REST |
+| **Magic Hour** | Animate a still image | Credits per clip | REST |
 | **MotionDen** | AI video gen with templates | $14-$199/mo | API + UI |
 | **Vidico** | Human production service | Project-based | n/a |
 
@@ -170,18 +170,34 @@ handoff_brief:
 
 ### Recipe 6: Magic Hour — AI character animation
 
+Set `MAGICHOUR_API_KEY` in your environment using a key from [API Keys](https://magichour.ai/developer?tab=api-keys). First [estimate the credits](https://docs.magichour.ai/api-reference/video-projects/estimate-video-credits) for a 10-second clip using your account's defaults. This request creates no project.
+
 ```bash
-curl -X POST "https://api.magichour.ai/v1/animations" \
+curl -sS --fail-with-body "https://api.magichour.ai/v1/estimate/video?tool=image-to-video&end_seconds=10" \
+  -H "Authorization: Bearer $MAGICHOUR_API_KEY"
+```
+
+Get approval for `estimated_credits` before spending credits. Use a 9:16 image you have permission to animate. Replace the example URL with a direct file URL ending in a supported extension such as `.jpg`, or the `file_path` from a Magic Hour upload. Submit [Image to Video](https://docs.magichour.ai/api-reference/video-projects/image-to-video) once and save the returned `id`.
+
+```bash
+curl -sS --fail-with-body "https://api.magichour.ai/v1/image-to-video" \
   -H "Authorization: Bearer $MAGICHOUR_API_KEY" \
+  -H "Content-Type: application/json" \
   -d '{
-    "type": "image-to-video",
-    "source_image_url": "https://cdn.brand.com/founder-static.jpg",
-    "motion_prompt": "subtle head turn + smile + natural breathing, no exaggerated movement",
-    "duration_s": 10,
-    "aspect_ratio": "9:16",
-    "fps": 30
+    "end_seconds": 10,
+    "assets": {"image_file_path": "https://cdn.brand.com/founder-static.jpg"},
+    "style": {"prompt": "subtle head turn + smile + natural breathing, no exaggerated movement"}
   }'
 ```
+
+Set `PROJECT_ID` to that `id` and [check the project](https://docs.magichour.ai/api-reference/video-projects/get-video-details).
+
+```bash
+curl -sS --fail-with-body "https://api.magichour.ai/v1/video-projects/$PROJECT_ID" \
+  -H "Authorization: Bearer $MAGICHOUR_API_KEY"
+```
+
+While `status` is `queued` or `rendering`, wait and repeat only the last request. Stop on `error` or `canceled`. On `complete`, download `downloads[0].url` before it expires and check `fps` if delivery requires 30 fps.
 
 ### Recipe 7: Pre-launch QA — policy + brand voice check
 
@@ -297,13 +313,13 @@ AI variant 5 may look stylistically different from variant 1. Use seed parameter
 - AdCreative.ai: 100/hour standard; 500/hour pro
 - Bannerbear: 50/min default
 - Creatify: 10 concurrent renders standard
-- Magic Hour: 5 concurrent
+- Magic Hour API jobs can queue. Web concurrency limits apply separately.
 
 ### Cost per asset
 - AdCreative.ai static: $0.10-$0.50/variant
 - Bannerbear: $0.10/image
 - Creatify video: $3-$10/clip
-- Magic Hour: $1-$5/clip
+- For Magic Hour, use the estimate in Recipe 6. If you change the duration, model, resolution or audio, update the estimate request to match before submitting.
 - Sora/Veo via video-creator: $5-$20/clip
 
 ### Iteration latency
@@ -330,7 +346,7 @@ For premium / brand-critical video, defer to `video-creator` (Sora/Veo/Kling/Run
 - Bannerbear API: https://www.bannerbear.com/api
 - Bannerbear templates: https://www.bannerbear.com/help/articles/
 - Creatify API: https://docs.creatify.ai/
-- Magic Hour API: https://docs.magichour.ai/
+- [Magic Hour API job queue and billing](https://docs.magichour.ai/billing/subscription-pricing)
 - MotionDen API: https://www.motionden.com/api
 - Vidico: https://www.vidico.com/
 - Meta validate_creative: https://developers.facebook.com/docs/marketing-api/reference/ad-creative/
